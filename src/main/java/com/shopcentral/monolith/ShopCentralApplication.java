@@ -1,5 +1,8 @@
 package com.shopcentral.monolith;
 
+import com.shopcentral.monolith.catalog.api.ProjectRoutes;
+import com.shopcentral.monolith.catalog.application.ProjectService;
+import com.shopcentral.monolith.catalog.infrastructure.HardCodedProjectSettings;
 import com.shopcentral.monolith.shared.http.HttpApi;
 
 import java.io.IOException;
@@ -22,10 +25,12 @@ public final class ShopCentralApplication {
 
     /** Wires the application and starts the server. Tests call this with port 0. */
     public static HttpApi start(int port) throws IOException {
-        // TODO(lab-6.1): create a ProjectService from HardCodedProjectSettings.shopCentral().
+        ProjectService projectService = new ProjectService(HardCodedProjectSettings.shopCentral());
+        // TODO(lab-6.4): create a StoreService from SeedStores.all().
 
         HttpApi api = HttpApi.create(port);
-        // TODO(lab-6.2): register new ProjectRoutes(projectService) with the api, before it starts.
+        api.register(new ProjectRoutes(projectService));
+        // TODO(lab-6.4): register new StoreRoutes(storeService).
         api.start();
         return api;
     }

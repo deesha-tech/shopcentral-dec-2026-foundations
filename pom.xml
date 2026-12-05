@@ -15,7 +15,6 @@
   <properties>
     <!-- The Java level. `release` checks both the language and the JDK API you use, so code that
          compiles here runs on any JDK from 17 up. -->
-    <!-- TODO(lab-2.1): change 17 to 21, run ./mvnw -q clean compile on JDK 17, read the error, then change it back. -->
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
@@ -114,9 +113,15 @@
           </archive>
         </configuration>
       </plugin>
-      <!-- TODO(lab-2.2): add the exec-maven-plugin here, with ${exec-maven-plugin.version} and
-           <configuration><mainClass>${main.class}</mainClass></configuration>, so that
-           `./mvnw -q compile exec:java` starts ShopCentral. Lab 6 needs it. -->
+      <!-- exec:java runs the main class on the project's runtime classpath: `./mvnw -q compile exec:java`. -->
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <version>${exec-maven-plugin.version}</version>
+        <configuration>
+          <mainClass>${main.class}</mainClass>
+        </configuration>
+      </plugin>
     </plugins>
   </build>
 </project>

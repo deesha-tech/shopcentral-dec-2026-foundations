@@ -1,13 +1,11 @@
 package com.shopcentral.monolith.catalog.domain;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** Lab 4: a SKU that exists is valid. */
-@Disabled("enable in Lab 4")
 class SkuTest {
 
     @Test

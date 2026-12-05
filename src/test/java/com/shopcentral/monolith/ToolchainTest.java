@@ -1,6 +1,5 @@
 package com.shopcentral.monolith;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.io.DataInputStream;
@@ -10,7 +9,6 @@ import java.io.InputStream;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /** Lab 2: the build uses the JDK and the Java level the POM says it does. */
-@Disabled("enable in Lab 2")
 class ToolchainTest {
 
     @Test

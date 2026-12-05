@@ -1,0 +1,19 @@
+# CJ-02 · the stores. Run the server first:  ./mvnw -q compile exec:java
+
+@host = http://localhost:8080
+
+### Every store: key, name in its default language, languages, countries and channels. Expect 200.
+GET {{host}}/api/stores
+Accept: application/json
+
+### One store. The German store's name is in German, its default language.
+GET {{host}}/api/stores/shopcentral-de
+Accept: application/json
+
+### The Indian store. Its name has a Hindi translation, but the API answers in the default language for now.
+GET {{host}}/api/stores/shopcentral-in
+Accept: application/json
+
+### An unknown key. Expect 404 and application/problem+json naming the key.
+GET {{host}}/api/stores/shopcentral-mars
+Accept: application/json

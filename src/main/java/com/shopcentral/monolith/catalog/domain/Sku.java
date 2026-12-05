@@ -26,16 +26,31 @@ public final class Sku {
 
     /** Normalises, then validates. Throws {@link IllegalArgumentException} with the reason when the input is bad. */
     public static Sku of(String raw) {
-        // TODO(lab-4.1): refuse null with Objects.requireNonNull(raw, "sku"), then strip and upper-case
-        //  with Locale.ROOT.
-        // TODO(lab-4.2): refuse a blank SKU, then one shorter than MIN_LENGTH or longer than MAX_LENGTH.
-        // TODO(lab-4.3): refuse anything FORMAT does not match, then return new Sku(normalised).
-        throw new UnsupportedOperationException("TODO(lab-4.1)");
+        Objects.requireNonNull(raw, "sku");
+        String normalised = raw.strip().toUpperCase(Locale.ROOT);
+        if (normalised.isEmpty()) {
+            throw new IllegalArgumentException("A SKU cannot be blank");
+        }
+        if (normalised.length() < MIN_LENGTH || normalised.length() > MAX_LENGTH) {
+            throw new IllegalArgumentException("A SKU has " + MIN_LENGTH + " to " + MAX_LENGTH
+                    + " characters, but '" + normalised + "' has " + normalised.length());
+        }
+        if (!FORMAT.matcher(normalised).matches()) {
+            throw new IllegalArgumentException("A SKU is letters and digits in groups joined by single hyphens, "
+                    + "but was '" + normalised + "'");
+        }
+        return new Sku(normalised);
     }
 
     public String value() {
         return value;
     }
 
-    // TODO(lab-4.4): override toString() to return the value, so a Sku reads well in logs and test failures.
+    // TODO(lab-5.1): EqualityContractTest finds that Sku.of("abc") does not equal Sku.of("ABC"): this class still
+    //  inherits identity equality from Object. Override equals and hashCode, both on value.
+
+    @Override
+    public String toString() {
+        return value;
+    }
 }

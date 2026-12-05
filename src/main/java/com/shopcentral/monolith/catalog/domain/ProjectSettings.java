@@ -1,7 +1,5 @@
 package com.shopcentral.monolith.catalog.domain;
 
-import com.shopcentral.monolith.catalog.api.ProjectView;
-
 import java.util.List;
 import java.util.Objects;
 
@@ -20,11 +18,5 @@ public record ProjectSettings(String key, String name, List<String> currencies, 
         currencies = List.copyOf(currencies);
         languages = List.copyOf(languages);
         countries = List.copyOf(countries);
-    }
-
-    // TODO(lab-3.2): this method makes the domain depend on the api layer, and LayeringTest says so.
-    //  Move the mapping into a new class, catalog/api/ProjectViewMapper, then delete this method and its import.
-    public ProjectView toView() {
-        return new ProjectView(key, name, currencies, languages, countries);
     }
 }

@@ -4,7 +4,6 @@ import com.shopcentral.monolith.ShopCentralApplication;
 import com.shopcentral.monolith.shared.http.HttpApi;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
@@ -17,7 +16,6 @@ import java.net.http.HttpResponse;
 import static org.assertj.core.api.Assertions.assertThat;
 
 /** Lab 6: the whole application answers its first request. Starts the real server on a free port. */
-@Disabled("enable in Lab 6")
 class ProjectApiTest {
 
     private static final HttpClient CLIENT = HttpClient.newHttpClient();

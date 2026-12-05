@@ -1,5 +1,3 @@
-// TODO(lab-3.1): read this file and the package-info.java of application, infrastructure and api. Each one
-//  states what its role may depend on. LayeringTest enforces exactly these rules.
 /**
  * <b>domain</b>: what the catalogue is. Value objects, entities and the rules that keep them valid.
  *

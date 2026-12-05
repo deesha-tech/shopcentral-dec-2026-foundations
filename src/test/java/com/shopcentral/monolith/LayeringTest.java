@@ -1,6 +1,5 @@
 package com.shopcentral.monolith;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.io.IOException;
@@ -19,7 +18,6 @@ import static org.assertj.core.api.Assertions.assertThat;
  * Lab 3: dependencies point inward. A test that reads the source files and checks each import against the
  * rules of the four roles. TST-01 replaces it with ArchUnit; the rules stay the same.
  */
-@Disabled("enable in Lab 3")
 class LayeringTest {
 
     private static final Path SOURCES = Path.of("src/main/java/com/shopcentral/monolith");

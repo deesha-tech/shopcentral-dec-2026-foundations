@@ -15,7 +15,6 @@ public final class ProjectRoutes implements Routes {
 
     @Override
     public void register(HttpApi api) {
-        // TODO(lab-3.3): map with ProjectViewMapper.toView(projectService.current()) instead.
-        api.get("/api/project", request -> projectService.current().toView());
+        api.get("/api/project", request -> ProjectViewMapper.toView(projectService.current()));
     }
 }
