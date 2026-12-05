@@ -79,6 +79,19 @@ itself.
 You need Git, a JDK 17 or newer, and a terminal. On Windows use Git Bash, or PowerShell with `mvnw.cmd` instead
 of `./mvnw`.
 
+### Already cloned the batch repository in CJ-01? Use that folder
+
+You cloned `deesha-tech/shopcentral-dec-2026-foundations` in the first session, so `origin` is the batch
+repository and `git pull` brings each new session. Keep it that way. Fork the repository in the browser
+(**Fork** → **Create fork**), then connect your fork once, under the name `fork`:
+
+```bash
+git remote add fork https://github.com/asharao/shopcentral-dec-2026-foundations.git
+```
+
+For every homework: `git switch main`, `git pull`, `git switch -c <the ticket's branch>`, make the change,
+`./mvnw verify`, commit, then `git push -u fork HEAD` and open the link it prints. Skip the next two sections.
+
 ### Once: fork, clone, and remember where the batch repository is
 
 1. **Fork.** On `https://github.com/deesha-tech/shopcentral-dec-2026-foundations`, click **Fork** at the top right, keep the name,
@@ -157,7 +170,7 @@ git push
 
 | What you see | What to do |
 |---|---|
-| `Permission to deesha-tech/shopcentral-dec-2026-foundations.git denied` | You pushed to the batch repository, not your fork. `git remote -v` must show your username for `origin`. |
+| `Permission to deesha-tech/shopcentral-dec-2026-foundations.git denied` | You pushed to the batch repository, not your fork. Push to the remote that shows your username in `git remote -v`: `fork` if you cloned the batch repository in CJ-01, otherwise `origin`. |
 | `! [rejected] main -> main (non-fast-forward)` | You committed on `main`. Run `git switch -c my-work`, then reset `main` as in the README's *Keeping your fork in step*. |
 | The pull request shows dozens of changed files | Your branch started from an old `main`. Sync your fork, then `git rebase upstream/main` on your branch, or ask the trainer. |
 | *"This branch has conflicts"* | You changed a file someone else changed. Homework never needs that; check *files you may touch* in the ticket. |
