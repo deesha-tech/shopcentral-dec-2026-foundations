@@ -57,13 +57,12 @@ public final class Request {
     /** The JSON body read into a record or class. */
     public <T> T body(Class<T> type) {
         if (body.length == 0) {
-            throw HttpProblem.badRequest("malformed-body", "Malformed request body", "A JSON body is required.");
+            throw HttpProblem.badRequest("A JSON body is required");
         }
         try {
             return Json.read(body, type);
         } catch (RuntimeException e) {
-            throw HttpProblem.badRequest("malformed-body", "Malformed request body",
-                    "The body is not valid JSON for " + type.getSimpleName() + ".");
+            throw HttpProblem.badRequest("The body is not valid JSON for " + type.getSimpleName());
         }
     }
 }

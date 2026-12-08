@@ -1,0 +1,422 @@
+[
+  {
+    "key": "fashion",
+    "parentKey": null,
+    "name": {
+      "en": "Fashion",
+      "hi-IN": "फ़ैशन",
+      "de-DE": "Mode"
+    },
+    "slug": {
+      "en": "fashion",
+      "de-DE": "mode"
+    },
+    "orderHint": "0.10"
+  },
+  {
+    "key": "men",
+    "parentKey": "fashion",
+    "name": {
+      "en": "Men",
+      "hi-IN": "पुरुष",
+      "de-DE": "Herren"
+    },
+    "slug": {
+      "en": "men",
+      "de-DE": "herren"
+    },
+    "orderHint": "0.11"
+  },
+  {
+    "key": "men-ethnic-wear",
+    "parentKey": "men",
+    "name": {
+      "en": "Men's Ethnic Wear",
+      "hi-IN": "पुरुषों के पारंपरिक परिधान",
+      "de-DE": "Traditionelle Herrenmode"
+    },
+    "slug": {
+      "en": "men-ethnic-wear",
+      "de-DE": "traditionelle-herrenmode"
+    },
+    "orderHint": "0.111"
+  },
+  {
+    "key": "women",
+    "parentKey": "fashion",
+    "name": {
+      "en": "Women",
+      "hi-IN": "महिलाएँ",
+      "de-DE": "Damen"
+    },
+    "slug": {
+      "en": "women",
+      "de-DE": "damen"
+    },
+    "orderHint": "0.12"
+  },
+  {
+    "key": "footwear",
+    "parentKey": "fashion",
+    "name": {
+      "en": "Footwear",
+      "hi-IN": "जूते-चप्पल",
+      "de-DE": "Schuhe"
+    },
+    "slug": {
+      "en": "footwear",
+      "de-DE": "schuhe"
+    },
+    "orderHint": "0.13"
+  },
+  {
+    "key": "electronics",
+    "parentKey": null,
+    "name": {
+      "en": "Electronics",
+      "hi-IN": "इलेक्ट्रॉनिक्स",
+      "de-DE": "Elektronik"
+    },
+    "slug": {
+      "en": "electronics",
+      "de-DE": "elektronik"
+    },
+    "orderHint": "0.20"
+  },
+  {
+    "key": "mobiles",
+    "parentKey": "electronics",
+    "name": {
+      "en": "Mobiles & Accessories",
+      "hi-IN": "मोबाइल और एक्सेसरीज़",
+      "de-DE": "Smartphones & Zubehör"
+    },
+    "slug": {
+      "en": "mobiles",
+      "de-DE": "smartphones-zubehoer"
+    },
+    "orderHint": "0.21"
+  },
+  {
+    "key": "audio",
+    "parentKey": "electronics",
+    "name": {
+      "en": "Audio",
+      "hi-IN": "ऑडियो",
+      "de-DE": "Audio"
+    },
+    "slug": {
+      "en": "audio",
+      "de-DE": "audio"
+    },
+    "orderHint": "0.22"
+  },
+  {
+    "key": "computers",
+    "parentKey": "electronics",
+    "name": {
+      "en": "Computers",
+      "hi-IN": "कंप्यूटर",
+      "de-DE": "Computer"
+    },
+    "slug": {
+      "en": "computers",
+      "de-DE": "computer"
+    },
+    "orderHint": "0.23"
+  },
+  {
+    "key": "wearables",
+    "parentKey": "electronics",
+    "name": {
+      "en": "Wearables",
+      "hi-IN": "वियरेबल्स",
+      "de-DE": "Wearables"
+    },
+    "slug": {
+      "en": "wearables",
+      "de-DE": "wearables"
+    },
+    "orderHint": "0.24"
+  },
+  {
+    "key": "home-kitchen",
+    "parentKey": null,
+    "name": {
+      "en": "Home & Kitchen",
+      "hi-IN": "घर और रसोई",
+      "de-DE": "Haus & Küche"
+    },
+    "slug": {
+      "en": "home-kitchen",
+      "de-DE": "haus-kueche"
+    },
+    "orderHint": "0.30"
+  },
+  {
+    "key": "cookware",
+    "parentKey": "home-kitchen",
+    "name": {
+      "en": "Cookware",
+      "hi-IN": "बर्तन",
+      "de-DE": "Kochgeschirr"
+    },
+    "slug": {
+      "en": "cookware",
+      "de-DE": "kochgeschirr"
+    },
+    "orderHint": "0.31"
+  },
+  {
+    "key": "kitchen-appliances",
+    "parentKey": "home-kitchen",
+    "name": {
+      "en": "Kitchen Appliances",
+      "hi-IN": "रसोई उपकरण",
+      "de-DE": "Küchengeräte"
+    },
+    "slug": {
+      "en": "kitchen-appliances",
+      "de-DE": "kuechengeraete"
+    },
+    "orderHint": "0.32"
+  },
+  {
+    "key": "bedding",
+    "parentKey": "home-kitchen",
+    "name": {
+      "en": "Bedding",
+      "hi-IN": "बिस्तर",
+      "de-DE": "Bettwäsche"
+    },
+    "slug": {
+      "en": "bedding",
+      "de-DE": "bettwaesche"
+    },
+    "orderHint": "0.33"
+  },
+  {
+    "key": "home-decor",
+    "parentKey": "home-kitchen",
+    "name": {
+      "en": "Home Décor",
+      "hi-IN": "घर की सजावट",
+      "de-DE": "Wohndeko"
+    },
+    "slug": {
+      "en": "home-decor",
+      "de-DE": "wohndeko"
+    },
+    "orderHint": "0.34"
+  },
+  {
+    "key": "beauty",
+    "parentKey": null,
+    "name": {
+      "en": "Beauty & Personal Care",
+      "hi-IN": "सौंदर्य और देखभाल",
+      "de-DE": "Beauty & Pflege"
+    },
+    "slug": {
+      "en": "beauty",
+      "de-DE": "beauty-pflege"
+    },
+    "orderHint": "0.40"
+  },
+  {
+    "key": "skincare",
+    "parentKey": "beauty",
+    "name": {
+      "en": "Skincare",
+      "hi-IN": "त्वचा की देखभाल",
+      "de-DE": "Hautpflege"
+    },
+    "slug": {
+      "en": "skincare",
+      "de-DE": "hautpflege"
+    },
+    "orderHint": "0.41"
+  },
+  {
+    "key": "bath-body",
+    "parentKey": "beauty",
+    "name": {
+      "en": "Bath & Body",
+      "hi-IN": "स्नान और शरीर",
+      "de-DE": "Bad & Körper"
+    },
+    "slug": {
+      "en": "bath-body",
+      "de-DE": "bad-koerper"
+    },
+    "orderHint": "0.42"
+  },
+  {
+    "key": "grocery",
+    "parentKey": null,
+    "name": {
+      "en": "Grocery",
+      "hi-IN": "किराना",
+      "de-DE": "Lebensmittel"
+    },
+    "slug": {
+      "en": "grocery",
+      "de-DE": "lebensmittel"
+    },
+    "orderHint": "0.50"
+  },
+  {
+    "key": "tea-coffee",
+    "parentKey": "grocery",
+    "name": {
+      "en": "Tea & Coffee",
+      "hi-IN": "चाय और कॉफ़ी",
+      "de-DE": "Tee & Kaffee"
+    },
+    "slug": {
+      "en": "tea-coffee",
+      "de-DE": "tee-kaffee"
+    },
+    "orderHint": "0.51"
+  },
+  {
+    "key": "staples",
+    "parentKey": "grocery",
+    "name": {
+      "en": "Staples & Spices",
+      "hi-IN": "अनाज और मसाले",
+      "de-DE": "Grundnahrungsmittel & Gewürze"
+    },
+    "slug": {
+      "en": "staples",
+      "de-DE": "grundnahrungsmittel-gewuerze"
+    },
+    "orderHint": "0.52"
+  },
+  {
+    "key": "books",
+    "parentKey": null,
+    "name": {
+      "en": "Books",
+      "hi-IN": "किताबें",
+      "de-DE": "Bücher"
+    },
+    "slug": {
+      "en": "books",
+      "de-DE": "buecher"
+    },
+    "orderHint": "0.60"
+  },
+  {
+    "key": "fiction",
+    "parentKey": "books",
+    "name": {
+      "en": "Fiction",
+      "hi-IN": "कथा साहित्य",
+      "de-DE": "Belletristik"
+    },
+    "slug": {
+      "en": "fiction",
+      "de-DE": "belletristik"
+    },
+    "orderHint": "0.61"
+  },
+  {
+    "key": "non-fiction",
+    "parentKey": "books",
+    "name": {
+      "en": "Non-fiction",
+      "hi-IN": "कथेतर",
+      "de-DE": "Sachbücher"
+    },
+    "slug": {
+      "en": "non-fiction",
+      "de-DE": "sachbuecher"
+    },
+    "orderHint": "0.62"
+  },
+  {
+    "key": "childrens-books",
+    "parentKey": "books",
+    "name": {
+      "en": "Children's Books",
+      "hi-IN": "बच्चों की किताबें",
+      "de-DE": "Kinderbücher"
+    },
+    "slug": {
+      "en": "childrens-books",
+      "de-DE": "kinderbuecher"
+    },
+    "orderHint": "0.63"
+  },
+  {
+    "key": "sports-fitness",
+    "parentKey": null,
+    "name": {
+      "en": "Sports & Fitness",
+      "hi-IN": "खेल और फ़िटनेस",
+      "de-DE": "Sport & Fitness"
+    },
+    "slug": {
+      "en": "sports-fitness",
+      "de-DE": "sport-fitness"
+    },
+    "orderHint": "0.70"
+  },
+  {
+    "key": "yoga",
+    "parentKey": "sports-fitness",
+    "name": {
+      "en": "Yoga",
+      "hi-IN": "योग",
+      "de-DE": "Yoga"
+    },
+    "slug": {
+      "en": "yoga",
+      "de-DE": "yoga"
+    },
+    "orderHint": "0.71"
+  },
+  {
+    "key": "cricket",
+    "parentKey": "sports-fitness",
+    "name": {
+      "en": "Cricket",
+      "hi-IN": "क्रिकेट",
+      "de-DE": "Cricket"
+    },
+    "slug": {
+      "en": "cricket",
+      "de-DE": "cricket"
+    },
+    "orderHint": "0.72"
+  },
+  {
+    "key": "fitness",
+    "parentKey": "sports-fitness",
+    "name": {
+      "en": "Fitness Accessories",
+      "hi-IN": "फ़िटनेस एक्सेसरीज़",
+      "de-DE": "Fitnesszubehör"
+    },
+    "slug": {
+      "en": "fitness",
+      "de-DE": "fitnesszubehoer"
+    },
+    "orderHint": "0.73"
+  },
+  {
+    "key": "bundles",
+    "parentKey": null,
+    "name": {
+      "en": "Bundles",
+      "hi-IN": "कॉम्बो ऑफ़र",
+      "de-DE": "Sets & Bundles"
+    },
+    "slug": {
+      "en": "bundles",
+      "de-DE": "sets-bundles"
+    },
+    "orderHint": "0.80"
+  }
+]

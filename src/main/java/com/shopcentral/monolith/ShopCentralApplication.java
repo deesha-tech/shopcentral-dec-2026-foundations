@@ -1,11 +1,22 @@
 package com.shopcentral.monolith;
 
+import com.shopcentral.monolith.catalog.api.CategoryRoutes;
+import com.shopcentral.monolith.catalog.api.ProductRoutes;
 import com.shopcentral.monolith.catalog.api.ProjectRoutes;
 import com.shopcentral.monolith.catalog.api.StoreRoutes;
+import com.shopcentral.monolith.catalog.application.CategoryService;
+import com.shopcentral.monolith.catalog.application.ProductListingService;
+import com.shopcentral.monolith.catalog.application.ProductService;
 import com.shopcentral.monolith.catalog.application.ProjectService;
 import com.shopcentral.monolith.catalog.application.StoreService;
+import com.shopcentral.monolith.catalog.application.VariantMatrixService;
+import com.shopcentral.monolith.catalog.domain.ProductIndex;
+import com.shopcentral.monolith.catalog.infrastructure.CatalogSeed;
 import com.shopcentral.monolith.catalog.infrastructure.HardCodedProjectSettings;
 import com.shopcentral.monolith.catalog.infrastructure.SeedStores;
+import com.shopcentral.monolith.pricing.application.ProductPriceService;
+import com.shopcentral.monolith.pricing.domain.BasePrices;
+import com.shopcentral.monolith.pricing.infrastructure.PricingSeed;
 import com.shopcentral.monolith.shared.http.HttpApi;
 
 import java.io.IOException;
@@ -30,15 +41,22 @@ public final class ShopCentralApplication {
     public static HttpApi start(int port) throws IOException {
         ProjectService projectService = new ProjectService(HardCodedProjectSettings.shopCentral());
         StoreService storeService = new StoreService(SeedStores.all());
-        // TODO(lab-1.6): create a ChannelService from SeedChannels.all(), and a StoreContextService from the
-        //  store service and the channel service.
-        // TODO(lab-2.6): create a PriceContextParameters from the store, channel and project services.
+
+        // The catalogue in memory, built once from the seed: every lookup a route makes is answered from it.
+        ProductIndex products = new ProductIndex(CatalogSeed.products(), projectService.current().languages());
+        ProductPriceService priceService = new ProductPriceService(new BasePrices(PricingSeed.basePrices()), products);
+        ProductService productService = new ProductService(products);
+        ProductListingService listingService = new ProductListingService(products, priceService);
+        CategoryService categoryService = new CategoryService(CatalogSeed.categories());
+        VariantMatrixService variantMatrixService = new VariantMatrixService(CatalogSeed.attributeDefinitions());
 
         HttpApi api = HttpApi.create(port);
         api.register(new ProjectRoutes(projectService));
         api.register(new StoreRoutes(storeService));
-        // TODO(lab-1.6): register new StoreContextRoutes(storeContextService).
-        // TODO(lab-2.6): register new PriceContextRoutes(priceContextParameters).
+        ProductRoutes productRoutes = new ProductRoutes(productService, listingService, categoryService,
+                variantMatrixService, priceService, storeService, projectService);
+        api.register(productRoutes);
+        api.register(new CategoryRoutes(categoryService, storeService, projectService, productRoutes));
         api.start();
         return api;
     }

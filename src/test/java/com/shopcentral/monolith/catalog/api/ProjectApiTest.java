@@ -50,11 +50,7 @@ class ProjectApiTest {
 
         assertThat(response.statusCode()).isEqualTo(404);
         assertThat(response.headers().firstValue("Content-Type")).hasValue("application/problem+json");
-        JsonNode problem = JSON.readTree(response.body());
-        assertThat(problem.get("status").asInt()).isEqualTo(404);
-        assertThat(problem.get("type").asString()).isEqualTo("about:blank");
-        assertThat(problem.get("code").asString()).isEqualTo("route-not-found");
-        assertThat(problem.get("requestId").asString()).isNotBlank();
+        assertThat(JSON.readTree(response.body()).get("status").asInt()).isEqualTo(404);
     }
 
     private static HttpResponse<String> get(String path) throws Exception {

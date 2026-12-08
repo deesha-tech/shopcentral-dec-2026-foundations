@@ -1,0 +1,786 @@
+{
+  "attributeDefinitions": [
+    {
+      "name": "brand",
+      "type": "enum",
+      "label": {
+        "en": "Brand",
+        "hi-IN": "ब्रांड",
+        "de-DE": "Marke"
+      },
+      "searchable": true,
+      "variantAxis": false,
+      "values": [
+        {
+          "key": "sutra",
+          "label": {
+            "en": "Sutra"
+          }
+        },
+        {
+          "key": "kairo",
+          "label": {
+            "en": "Kairo"
+          }
+        },
+        {
+          "key": "voltix",
+          "label": {
+            "en": "Voltix"
+          }
+        },
+        {
+          "key": "rasoi",
+          "label": {
+            "en": "Rasoi"
+          }
+        },
+        {
+          "key": "ghar",
+          "label": {
+            "en": "Ghar"
+          }
+        },
+        {
+          "key": "aranya",
+          "label": {
+            "en": "Aranya"
+          }
+        },
+        {
+          "key": "chai-bagaan",
+          "label": {
+            "en": "Chai Bagaan"
+          }
+        },
+        {
+          "key": "dharti-organics",
+          "label": {
+            "en": "Dharti Organics"
+          }
+        },
+        {
+          "key": "pustak-press",
+          "label": {
+            "en": "Pustak Press"
+          }
+        },
+        {
+          "key": "khel",
+          "label": {
+            "en": "Khel"
+          }
+        }
+      ]
+    },
+    {
+      "name": "colour",
+      "type": "enum",
+      "label": {
+        "en": "Colour",
+        "hi-IN": "रंग",
+        "de-DE": "Farbe"
+      },
+      "searchable": true,
+      "variantAxis": true,
+      "values": [
+        {
+          "key": "indigo",
+          "label": {
+            "en": "Indigo",
+            "hi-IN": "नील",
+            "de-DE": "Indigo"
+          },
+          "hex": "#3F51B5"
+        },
+        {
+          "key": "white",
+          "label": {
+            "en": "White",
+            "hi-IN": "सफ़ेद",
+            "de-DE": "Weiß"
+          },
+          "hex": "#F4F1EA"
+        },
+        {
+          "key": "black",
+          "label": {
+            "en": "Black",
+            "hi-IN": "काला",
+            "de-DE": "Schwarz"
+          },
+          "hex": "#222222"
+        },
+        {
+          "key": "blue",
+          "label": {
+            "en": "Blue",
+            "hi-IN": "नीला",
+            "de-DE": "Blau"
+          },
+          "hex": "#5B7DB1"
+        },
+        {
+          "key": "red",
+          "label": {
+            "en": "Red",
+            "hi-IN": "लाल",
+            "de-DE": "Rot"
+          },
+          "hex": "#C2473F"
+        },
+        {
+          "key": "green",
+          "label": {
+            "en": "Green",
+            "hi-IN": "हरा",
+            "de-DE": "Grün"
+          },
+          "hex": "#7BA67A"
+        },
+        {
+          "key": "grey",
+          "label": {
+            "en": "Grey",
+            "hi-IN": "स्लेटी",
+            "de-DE": "Grau"
+          },
+          "hex": "#9A9A9A"
+        },
+        {
+          "key": "beige",
+          "label": {
+            "en": "Beige",
+            "hi-IN": "बेज",
+            "de-DE": "Beige"
+          },
+          "hex": "#D9C7A7"
+        },
+        {
+          "key": "pink",
+          "label": {
+            "en": "Pink",
+            "hi-IN": "गुलाबी",
+            "de-DE": "Rosa"
+          },
+          "hex": "#E8A1B5"
+        },
+        {
+          "key": "yellow",
+          "label": {
+            "en": "Yellow",
+            "hi-IN": "पीला",
+            "de-DE": "Gelb"
+          },
+          "hex": "#E7B200"
+        },
+        {
+          "key": "brown",
+          "label": {
+            "en": "Brown",
+            "hi-IN": "भूरा",
+            "de-DE": "Braun"
+          },
+          "hex": "#8B5E3C"
+        },
+        {
+          "key": "maroon",
+          "label": {
+            "en": "Maroon",
+            "hi-IN": "मैरून",
+            "de-DE": "Weinrot"
+          },
+          "hex": "#7B1E3A"
+        },
+        {
+          "key": "purple",
+          "label": {
+            "en": "Purple",
+            "hi-IN": "बैंगनी",
+            "de-DE": "Lila"
+          },
+          "hex": "#7B5EA7"
+        }
+      ]
+    },
+    {
+      "name": "size",
+      "type": "enum",
+      "label": {
+        "en": "Size",
+        "hi-IN": "साइज़",
+        "de-DE": "Größe"
+      },
+      "searchable": true,
+      "variantAxis": true,
+      "values": [
+        {
+          "key": "s",
+          "label": {
+            "en": "S"
+          }
+        },
+        {
+          "key": "m",
+          "label": {
+            "en": "M"
+          }
+        },
+        {
+          "key": "l",
+          "label": {
+            "en": "L"
+          }
+        },
+        {
+          "key": "xl",
+          "label": {
+            "en": "XL"
+          }
+        },
+        {
+          "key": "30",
+          "label": {
+            "en": "30"
+          }
+        },
+        {
+          "key": "32",
+          "label": {
+            "en": "32"
+          }
+        },
+        {
+          "key": "34",
+          "label": {
+            "en": "34"
+          }
+        },
+        {
+          "key": "uk6",
+          "label": {
+            "en": "UK 6"
+          }
+        },
+        {
+          "key": "uk7",
+          "label": {
+            "en": "UK 7"
+          }
+        },
+        {
+          "key": "uk8",
+          "label": {
+            "en": "UK 8"
+          }
+        },
+        {
+          "key": "uk9",
+          "label": {
+            "en": "UK 9"
+          }
+        },
+        {
+          "key": "queen",
+          "label": {
+            "en": "Queen",
+            "hi-IN": "क्वीन",
+            "de-DE": "Queen (160 × 200)"
+          }
+        },
+        {
+          "key": "king",
+          "label": {
+            "en": "King",
+            "hi-IN": "किंग",
+            "de-DE": "King (180 × 200)"
+          }
+        },
+        {
+          "key": "short-handle",
+          "label": {
+            "en": "Short handle",
+            "hi-IN": "शॉर्ट हैंडल",
+            "de-DE": "Kurzer Griff"
+          }
+        },
+        {
+          "key": "long-handle",
+          "label": {
+            "en": "Long handle",
+            "hi-IN": "लॉन्ग हैंडल",
+            "de-DE": "Langer Griff"
+          }
+        }
+      ]
+    },
+    {
+      "name": "material",
+      "type": "enum",
+      "label": {
+        "en": "Material",
+        "hi-IN": "सामग्री",
+        "de-DE": "Material"
+      },
+      "searchable": true,
+      "variantAxis": false,
+      "values": [
+        {
+          "key": "cotton",
+          "label": {
+            "en": "Cotton",
+            "hi-IN": "सूती",
+            "de-DE": "Baumwolle"
+          }
+        },
+        {
+          "key": "silk",
+          "label": {
+            "en": "Silk",
+            "hi-IN": "रेशम",
+            "de-DE": "Seide"
+          }
+        },
+        {
+          "key": "linen",
+          "label": {
+            "en": "Linen",
+            "hi-IN": "लिनन",
+            "de-DE": "Leinen"
+          }
+        },
+        {
+          "key": "denim",
+          "label": {
+            "en": "Denim",
+            "hi-IN": "डेनिम",
+            "de-DE": "Denim"
+          }
+        },
+        {
+          "key": "wool",
+          "label": {
+            "en": "Wool",
+            "hi-IN": "ऊन",
+            "de-DE": "Wolle"
+          }
+        },
+        {
+          "key": "leather",
+          "label": {
+            "en": "Leather",
+            "hi-IN": "चमड़ा",
+            "de-DE": "Leder"
+          }
+        },
+        {
+          "key": "mesh",
+          "label": {
+            "en": "Mesh",
+            "hi-IN": "मेश",
+            "de-DE": "Mesh"
+          }
+        },
+        {
+          "key": "stainless-steel",
+          "label": {
+            "en": "Stainless steel",
+            "hi-IN": "स्टेनलेस स्टील",
+            "de-DE": "Edelstahl"
+          }
+        },
+        {
+          "key": "cast-iron",
+          "label": {
+            "en": "Cast iron",
+            "hi-IN": "कच्चा लोहा",
+            "de-DE": "Gusseisen"
+          }
+        },
+        {
+          "key": "brass",
+          "label": {
+            "en": "Brass",
+            "hi-IN": "पीतल",
+            "de-DE": "Messing"
+          }
+        },
+        {
+          "key": "natural-rubber",
+          "label": {
+            "en": "Natural rubber",
+            "hi-IN": "प्राकृतिक रबर",
+            "de-DE": "Naturkautschuk"
+          }
+        },
+        {
+          "key": "english-willow",
+          "label": {
+            "en": "English willow",
+            "hi-IN": "इंग्लिश विलो",
+            "de-DE": "Englische Weide"
+          }
+        }
+      ]
+    },
+    {
+      "name": "gender",
+      "type": "enum",
+      "label": {
+        "en": "Gender",
+        "hi-IN": "वर्ग",
+        "de-DE": "Zielgruppe"
+      },
+      "searchable": true,
+      "variantAxis": false,
+      "values": [
+        {
+          "key": "men",
+          "label": {
+            "en": "Men",
+            "hi-IN": "पुरुष",
+            "de-DE": "Herren"
+          }
+        },
+        {
+          "key": "women",
+          "label": {
+            "en": "Women",
+            "hi-IN": "महिलाएँ",
+            "de-DE": "Damen"
+          }
+        },
+        {
+          "key": "unisex",
+          "label": {
+            "en": "Unisex",
+            "hi-IN": "यूनिसेक्स",
+            "de-DE": "Unisex"
+          }
+        }
+      ]
+    },
+    {
+      "name": "storage",
+      "type": "enum",
+      "label": {
+        "en": "Storage",
+        "hi-IN": "स्टोरेज",
+        "de-DE": "Speicher"
+      },
+      "searchable": true,
+      "variantAxis": true,
+      "values": [
+        {
+          "key": "128gb",
+          "label": {
+            "en": "128 GB"
+          }
+        },
+        {
+          "key": "256gb",
+          "label": {
+            "en": "256 GB"
+          }
+        },
+        {
+          "key": "512gb",
+          "label": {
+            "en": "512 GB"
+          }
+        }
+      ]
+    },
+    {
+      "name": "warranty-months",
+      "type": "number",
+      "label": {
+        "en": "Warranty (months)",
+        "hi-IN": "वारंटी (महीने)",
+        "de-DE": "Garantie (Monate)"
+      },
+      "searchable": true,
+      "variantAxis": false
+    },
+    {
+      "name": "capacity",
+      "type": "enum",
+      "label": {
+        "en": "Capacity",
+        "hi-IN": "क्षमता",
+        "de-DE": "Fassungsvermögen"
+      },
+      "searchable": true,
+      "variantAxis": true,
+      "values": [
+        {
+          "key": "3l",
+          "label": {
+            "en": "3 L",
+            "hi-IN": "3 लीटर",
+            "de-DE": "3 l"
+          }
+        },
+        {
+          "key": "5l",
+          "label": {
+            "en": "5 L",
+            "hi-IN": "5 लीटर",
+            "de-DE": "5 l"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pack",
+      "type": "enum",
+      "label": {
+        "en": "Pack size",
+        "hi-IN": "पैक साइज़",
+        "de-DE": "Packungsgröße"
+      },
+      "searchable": true,
+      "variantAxis": true,
+      "values": [
+        {
+          "key": "100ml",
+          "label": {
+            "en": "100 ml"
+          }
+        },
+        {
+          "key": "200ml",
+          "label": {
+            "en": "200 ml"
+          }
+        },
+        {
+          "key": "200g",
+          "label": {
+            "en": "200 g"
+          }
+        },
+        {
+          "key": "250g",
+          "label": {
+            "en": "250 g"
+          }
+        },
+        {
+          "key": "500g",
+          "label": {
+            "en": "500 g"
+          }
+        },
+        {
+          "key": "1kg",
+          "label": {
+            "en": "1 kg"
+          }
+        },
+        {
+          "key": "5kg",
+          "label": {
+            "en": "5 kg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "organic",
+      "type": "boolean",
+      "label": {
+        "en": "Organic",
+        "hi-IN": "ऑर्गेनिक",
+        "de-DE": "Bio"
+      },
+      "searchable": false,
+      "variantAxis": false
+    },
+    {
+      "name": "format",
+      "type": "enum",
+      "label": {
+        "en": "Format",
+        "hi-IN": "प्रारूप",
+        "de-DE": "Format"
+      },
+      "searchable": true,
+      "variantAxis": true,
+      "values": [
+        {
+          "key": "paperback",
+          "label": {
+            "en": "Paperback",
+            "hi-IN": "पेपरबैक",
+            "de-DE": "Taschenbuch"
+          }
+        },
+        {
+          "key": "hardcover",
+          "label": {
+            "en": "Hardcover",
+            "hi-IN": "हार्डकवर",
+            "de-DE": "Gebunden"
+          }
+        }
+      ]
+    },
+    {
+      "name": "language",
+      "type": "enum",
+      "label": {
+        "en": "Language",
+        "hi-IN": "भाषा",
+        "de-DE": "Sprache"
+      },
+      "searchable": true,
+      "variantAxis": false,
+      "values": [
+        {
+          "key": "english",
+          "label": {
+            "en": "English",
+            "hi-IN": "अंग्रेज़ी",
+            "de-DE": "Englisch"
+          }
+        },
+        {
+          "key": "hindi",
+          "label": {
+            "en": "Hindi",
+            "hi-IN": "हिन्दी",
+            "de-DE": "Hindi"
+          }
+        },
+        {
+          "key": "german",
+          "label": {
+            "en": "German",
+            "hi-IN": "जर्मन",
+            "de-DE": "Deutsch"
+          }
+        }
+      ]
+    },
+    {
+      "name": "author",
+      "type": "text",
+      "label": {
+        "en": "Author",
+        "hi-IN": "लेखक",
+        "de-DE": "Autor"
+      },
+      "searchable": false,
+      "variantAxis": false
+    },
+    {
+      "name": "pages",
+      "type": "number",
+      "label": {
+        "en": "Pages",
+        "hi-IN": "पृष्ठ",
+        "de-DE": "Seiten"
+      },
+      "searchable": false,
+      "variantAxis": false
+    }
+  ],
+  "productTypes": [
+    {
+      "key": "apparel",
+      "name": "Apparel",
+      "attributeNames": [
+        "brand",
+        "colour",
+        "size",
+        "material",
+        "gender"
+      ]
+    },
+    {
+      "key": "footwear",
+      "name": "Footwear",
+      "attributeNames": [
+        "brand",
+        "colour",
+        "size",
+        "material",
+        "gender"
+      ]
+    },
+    {
+      "key": "electronics",
+      "name": "Electronics",
+      "attributeNames": [
+        "brand",
+        "colour",
+        "storage",
+        "warranty-months"
+      ]
+    },
+    {
+      "key": "home",
+      "name": "Home & Kitchen",
+      "attributeNames": [
+        "brand",
+        "colour",
+        "size",
+        "material",
+        "capacity"
+      ]
+    },
+    {
+      "key": "beauty",
+      "name": "Beauty & Personal Care",
+      "attributeNames": [
+        "brand",
+        "pack"
+      ]
+    },
+    {
+      "key": "grocery",
+      "name": "Grocery",
+      "attributeNames": [
+        "brand",
+        "pack",
+        "organic"
+      ]
+    },
+    {
+      "key": "book",
+      "name": "Book",
+      "attributeNames": [
+        "brand",
+        "format",
+        "language",
+        "author",
+        "pages"
+      ]
+    },
+    {
+      "key": "sports",
+      "name": "Sports & Fitness",
+      "attributeNames": [
+        "brand",
+        "colour",
+        "size",
+        "material"
+      ]
+    },
+    {
+      "key": "bundle",
+      "name": "Bundle",
+      "attributeNames": []
+    }
+  ],
+  "facets": {
+    "default": [
+      "colour",
+      "price",
+      "priceStats"
+    ],
+    "denyList": [],
+    "maxDerived": 8
+  }
+}

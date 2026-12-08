@@ -19,13 +19,13 @@ import java.util.stream.Collectors;
 public enum SeedStores {
 
     INDIA("shopcentral-in", names("en-IN", "ShopCentral India", "hi-IN", "शॉपसेंट्रल इंडिया"),
-            List.of("en-IN", "hi-IN"), List.of("IN"), "INR", List.of("in-web", "in-mumbai-dc"), "Asia/Kolkata"),
+            List.of("en-IN", "hi-IN"), List.of("IN"), "INR", List.of("in-web", "in-mumbai-dc")),
 
     UNITED_KINGDOM("shopcentral-uk", names("en-GB", "ShopCentral UK"),
-            List.of("en-GB"), List.of("GB"), "GBP", List.of("uk-web", "uk-manchester-dc"), "Europe/London"),
+            List.of("en-GB"), List.of("GB"), "GBP", List.of("uk-web", "uk-manchester-dc")),
 
     GERMANY("shopcentral-de", names("de-DE", "ShopCentral Deutschland", "en-GB", "ShopCentral Germany"),
-            List.of("de-DE", "en-GB"), List.of("DE"), "EUR", List.of("de-web", "de-berlin-dc"), "Europe/Berlin");
+            List.of("de-DE", "en-GB"), List.of("DE"), "EUR", List.of("de-web", "de-berlin-dc"));
 
     private final String key;
     private final LocalizedString name;
@@ -33,17 +33,15 @@ public enum SeedStores {
     private final List<String> countries;
     private final Currency currency;
     private final List<String> channelKeys;
-    private final String timeZone;
 
     SeedStores(String key, LocalizedString name, List<String> languages, List<String> countries, String currency,
-               List<String> channelKeys, String timeZone) {
+               List<String> channelKeys) {
         this.key = key;
         this.name = name;
         this.languages = languages;
         this.countries = countries;
         this.currency = Currency.getInstance(currency);
         this.channelKeys = channelKeys;
-        this.timeZone = timeZone;
     }
 
     public String key() {
@@ -51,7 +49,7 @@ public enum SeedStores {
     }
 
     public Store toStore() {
-        return new Store(key, name, languages, countries, currency, channelKeys, timeZone);
+        return new Store(key, name, languages, countries, currency, channelKeys);
     }
 
     /** Every seeded store, in declaration order. */

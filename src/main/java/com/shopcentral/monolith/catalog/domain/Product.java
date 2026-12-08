@@ -2,6 +2,7 @@ package com.shopcentral.monolith.catalog.domain;
 
 import com.shopcentral.monolith.shared.domain.LocalizedString;
 
+import java.time.Instant;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
@@ -16,7 +17,10 @@ import java.util.Set;
  * <p>Immutable. Build one with {@link #builder()}; change one with {@link #withStatus} or {@link #toBuilder()},
  * which return a new product.
  */
-public final class Product {
+public final class Product implements Comparable<Product> {
+
+    /** The product type of a bundle (contract §15.4). */
+    public static final String BUNDLE_TYPE = "bundle";
 
     private final String key;
     private final LocalizedString name;
@@ -24,6 +28,12 @@ public final class Product {
     private final List<String> categoryKeys;
     private final List<Variant> variants;
     private final ProductStatus status;
+    private final LocalizedString description;
+    private final String productTypeKey;
+    private final List<String> storeKeys;
+    private final boolean subscribable;
+    private final Instant createdAt;
+    private final Bundle bundle;
 
     private Product(Builder builder) {
         this.key = builder.key;
@@ -32,6 +42,12 @@ public final class Product {
         this.categoryKeys = List.copyOf(builder.categoryKeys);
         this.variants = List.copyOf(builder.variants);
         this.status = builder.status;
+        this.description = builder.description;
+        this.productTypeKey = builder.productTypeKey;
+        this.storeKeys = List.copyOf(builder.storeKeys);
+        this.subscribable = builder.subscribable;
+        this.createdAt = builder.createdAt;
+        this.bundle = builder.bundle;
     }
 
     public static Builder builder() {
@@ -40,9 +56,11 @@ public final class Product {
 
     /** A builder pre-filled with this product, for building a changed copy. */
     public Builder toBuilder() {
-        Builder builder = new Builder().key(key).name(name).slug(slug).status(status);
+        Builder builder = new Builder().key(key).name(name).slug(slug).status(status).description(description)
+                .productTypeKey(productTypeKey).subscribable(subscribable).createdAt(createdAt).bundle(bundle);
         categoryKeys.forEach(builder::categoryKey);
         variants.forEach(builder::variant);
+        storeKeys.forEach(builder::storeKey);
         return builder;
     }
 
@@ -85,6 +103,62 @@ public final class Product {
         return status;
     }
 
+    /** The description, or {@code null} when there is none. */
+    public LocalizedString description() {
+        return description;
+    }
+
+    /** The product type, such as {@code apparel} or {@code bundle}; {@code null} when not set. */
+    public String productTypeKey() {
+        return productTypeKey;
+    }
+
+    public boolean isBundle() {
+        return BUNDLE_TYPE.equals(productTypeKey);
+    }
+
+    /** The stores the product is sold in. Unmodifiable. */
+    public List<String> storeKeys() {
+        return storeKeys;
+    }
+
+    public boolean isSoldIn(String storeKey) {
+        return storeKeys.contains(storeKey);
+    }
+
+    /** Whether a Subscribe &amp; Save line may be added. */
+    public boolean isSubscribable() {
+        return subscribable;
+    }
+
+    /** When the product was created, or {@code null} when unknown. The "newest" sort reads it. */
+    public Instant createdAt() {
+        return createdAt;
+    }
+
+    /** What a bundle contains, or {@code null} for an ordinary product. */
+    public Bundle bundle() {
+        return bundle;
+    }
+
+    /** The variant with this SKU, or {@code null}. */
+    public Variant variant(Sku sku) {
+        for (Variant variant : variants) {
+            if (variant.sku().equals(sku)) {
+                return variant;
+            }
+        }
+        return null;
+    }
+
+    /** The natural order of products. */
+    @Override
+    public int compareTo(Product other) {
+        // TODO(lab-5.1): by key, the same field equals compares, so that a TreeSet<Product> and a HashSet<Product>
+        //  agree on what a duplicate is. Say so in the Javadoc.
+        throw new UnsupportedOperationException("TODO(lab-5.1)");
+    }
+
     @Override
     public boolean equals(Object other) {
         if (this == other) {
@@ -115,8 +189,44 @@ public final class Product {
         private final List<String> categoryKeys = new ArrayList<>();
         private final List<Variant> variants = new ArrayList<>();
         private ProductStatus status = ProductStatus.DRAFT;
+        private LocalizedString description;
+        private String productTypeKey;
+        private final List<String> storeKeys = new ArrayList<>();
+        private boolean subscribable;
+        private Instant createdAt;
+        private Bundle bundle;
 
         private Builder() {
+        }
+
+        public Builder createdAt(Instant createdAt) {
+            this.createdAt = createdAt;
+            return this;
+        }
+
+        public Builder bundle(Bundle bundle) {
+            this.bundle = bundle;
+            return this;
+        }
+
+        public Builder description(LocalizedString description) {
+            this.description = description;
+            return this;
+        }
+
+        public Builder productTypeKey(String productTypeKey) {
+            this.productTypeKey = productTypeKey;
+            return this;
+        }
+
+        public Builder storeKey(String storeKey) {
+            this.storeKeys.add(Objects.requireNonNull(storeKey, "storeKey"));
+            return this;
+        }
+
+        public Builder subscribable(boolean subscribable) {
+            this.subscribable = subscribable;
+            return this;
         }
 
         public Builder key(String key) {

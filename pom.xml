@@ -53,8 +53,8 @@
   </dependencyManagement>
 
   <dependencies>
-    <!-- compile scope (the default): needed to compile and to run. Only the pre-built HTTP layer
-         in shared/http uses it; CJ-16 opens that layer up. -->
+    <!-- compile scope (the default): needed to compile and to run. Only pre-built code uses it: the HTTP
+         layer in shared/http and, from CJ-03, the seed reader in shared/infrastructure. CJ-16 opens both up. -->
     <dependency>
       <groupId>tools.jackson.core</groupId>
       <artifactId>jackson-databind</artifactId>

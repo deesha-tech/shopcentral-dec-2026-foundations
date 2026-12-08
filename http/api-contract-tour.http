@@ -22,21 +22,21 @@ GET {{host}}/api/stores
 ### CJ-02 · One store by key. An unknown key is a 404 problem detail.
 GET {{host}}/api/stores/{{store}}
 
-### CJ-03 · The active store, the price context (currency, country, channel, customer group)
+### CJ-04 · The active store, the price context (currency, country, channel, customer group)
 GET {{host}}/api/store-context?store={{store}}
 
-### CJ-03 · CJ-11 · The price context, including limited-time prices
+### CJ-04 · CJ-11 · The price context, including limited-time prices
 GET {{host}}/api/price-context?store={{store}}
 
 # ─── The catalogue ─────────────────────────────────────────────────────────────────────────────────────────
 
-### CJ-05 · CJ-06 · Products, paged and sorted
+### CJ-03 · Products, paged and sorted
 GET {{host}}/api/products?page=0&size=12&sort=price,asc
 
-### CJ-05 · One product by key. CJ-04 makes the unknown key a 404 problem detail.
+### CJ-03 · One product by key. CJ-05 makes the unknown key a 404 problem detail with a code.
 GET {{host}}/api/products/{{product}}
 
-### CJ-06 · By slug in a locale, the variants, and a bundle's parts
+### CJ-03 · By slug in a locale, the variants, and a bundle's parts
 GET {{host}}/api/products/by-slug/cotton-kurta?locale=en-IN
 
 ### CJ-09 · Text search

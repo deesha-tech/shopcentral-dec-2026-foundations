@@ -1,0 +1,2703 @@
+[
+  {
+    "key": "cotton-kurta",
+    "productTypeKey": "apparel",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Cotton Kurta",
+      "hi-IN": "सूती कुर्ता",
+      "de-DE": "Baumwoll-Kurta"
+    },
+    "slug": {
+      "en": "cotton-kurta",
+      "de-DE": "baumwoll-kurta"
+    },
+    "description": {
+      "en": "A hand-block-printed cotton kurta with a mandarin collar and side slits. Breathable enough for a Chennai summer, smart enough for a festival.",
+      "de-DE": "Eine handbedruckte Kurta aus Baumwolle mit Stehkragen und Seitenschlitzen. Luftig für den Sommer, festlich genug für jeden Anlass.",
+      "hi-IN": "हाथ की ब्लॉक प्रिंट वाला सूती कुर्ता, मैंडरिन कॉलर और साइड स्लिट के साथ। गर्मियों के लिए हल्का, त्योहारों के लिए सजीला।"
+    },
+    "categoryKeys": [
+      "men-ethnic-wear"
+    ],
+    "taxCategoryKey": "apparel",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-01-05T06:00:00Z",
+    "searchKeywords": [
+      "kurta",
+      "ethnic",
+      "festive",
+      "menswear"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "KURTA-COT-IND-S",
+        "attributes": {
+          "brand": "sutra",
+          "material": "cotton",
+          "gender": "men",
+          "colour": "indigo",
+          "size": "s"
+        },
+        "images": [
+          "https://placehold.co/800x800/3F51B5/FFFFFF/png?text=Cotton%20Kurta%0AIndigo%20%C2%B7%20S"
+        ]
+      },
+      {
+        "sku": "KURTA-COT-IND-M",
+        "attributes": {
+          "brand": "sutra",
+          "material": "cotton",
+          "gender": "men",
+          "colour": "indigo",
+          "size": "m"
+        },
+        "images": [
+          "https://placehold.co/800x800/3F51B5/FFFFFF/png?text=Cotton%20Kurta%0AIndigo%20%C2%B7%20M"
+        ]
+      },
+      {
+        "sku": "KURTA-COT-IND-L",
+        "attributes": {
+          "brand": "sutra",
+          "material": "cotton",
+          "gender": "men",
+          "colour": "indigo",
+          "size": "l"
+        },
+        "images": [
+          "https://placehold.co/800x800/3F51B5/FFFFFF/png?text=Cotton%20Kurta%0AIndigo%20%C2%B7%20L"
+        ]
+      },
+      {
+        "sku": "KURTA-COT-WHT-M",
+        "attributes": {
+          "brand": "sutra",
+          "material": "cotton",
+          "gender": "men",
+          "colour": "white",
+          "size": "m"
+        },
+        "images": [
+          "https://placehold.co/800x800/F4F1EA/222222/png?text=Cotton%20Kurta%0AWhite%20%C2%B7%20M"
+        ]
+      },
+      {
+        "sku": "KURTA-COT-WHT-L",
+        "attributes": {
+          "brand": "sutra",
+          "material": "cotton",
+          "gender": "men",
+          "colour": "white",
+          "size": "l"
+        },
+        "images": [
+          "https://placehold.co/800x800/F4F1EA/222222/png?text=Cotton%20Kurta%0AWhite%20%C2%B7%20L"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "silk-saree",
+    "productTypeKey": "apparel",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Banarasi Silk Saree",
+      "hi-IN": "बनारसी रेशमी साड़ी",
+      "de-DE": "Banarasi-Seidensari"
+    },
+    "slug": {
+      "en": "silk-saree",
+      "de-DE": "banarasi-seidensari"
+    },
+    "description": {
+      "en": "A handwoven Banarasi silk saree with a zari border, supplied with an unstitched blouse piece.",
+      "de-DE": "Ein handgewebter Banarasi-Sari aus Seide mit Zari-Bordüre, inklusive ungenähtem Blusenstoff.",
+      "hi-IN": "ज़री बॉर्डर वाली हाथ से बुनी बनारसी रेशमी साड़ी, बिना सिले ब्लाउज़ पीस के साथ।"
+    },
+    "categoryKeys": [
+      "women"
+    ],
+    "taxCategoryKey": "apparel",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk"
+    ],
+    "createdAt": "2026-01-19T06:00:00Z",
+    "searchKeywords": [
+      "saree",
+      "sari",
+      "wedding",
+      "ethnic",
+      "banarasi"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "SAREE-SLK-RED",
+        "attributes": {
+          "brand": "sutra",
+          "material": "silk",
+          "gender": "women",
+          "colour": "red"
+        },
+        "images": [
+          "https://placehold.co/800x800/C2473F/FFFFFF/png?text=Banarasi%20Silk%20Saree%0ARed"
+        ]
+      },
+      {
+        "sku": "SAREE-SLK-GRN",
+        "attributes": {
+          "brand": "sutra",
+          "material": "silk",
+          "gender": "women",
+          "colour": "green"
+        },
+        "images": [
+          "https://placehold.co/800x800/7BA67A/FFFFFF/png?text=Banarasi%20Silk%20Saree%0AGreen"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "linen-shirt",
+    "productTypeKey": "apparel",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Linen Shirt",
+      "hi-IN": "लिनन शर्ट",
+      "de-DE": "Leinenhemd"
+    },
+    "slug": {
+      "en": "linen-shirt",
+      "de-DE": "leinenhemd"
+    },
+    "description": {
+      "en": "A relaxed-fit pure linen shirt with a button-down collar. Gets softer with every wash.",
+      "de-DE": "Ein locker geschnittenes Hemd aus reinem Leinen mit Button-down-Kragen. Wird mit jeder Wäsche weicher."
+    },
+    "categoryKeys": [
+      "men"
+    ],
+    "taxCategoryKey": "apparel",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-02-02T06:00:00Z",
+    "searchKeywords": [
+      "shirt",
+      "linen",
+      "summer",
+      "menswear"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "SHIRT-LIN-WHT-M",
+        "attributes": {
+          "brand": "sutra",
+          "material": "linen",
+          "gender": "men",
+          "colour": "white",
+          "size": "m"
+        },
+        "images": [
+          "https://placehold.co/800x800/F4F1EA/222222/png?text=Linen%20Shirt%0AWhite%20%C2%B7%20M"
+        ]
+      },
+      {
+        "sku": "SHIRT-LIN-WHT-L",
+        "attributes": {
+          "brand": "sutra",
+          "material": "linen",
+          "gender": "men",
+          "colour": "white",
+          "size": "l"
+        },
+        "images": [
+          "https://placehold.co/800x800/F4F1EA/222222/png?text=Linen%20Shirt%0AWhite%20%C2%B7%20L"
+        ]
+      },
+      {
+        "sku": "SHIRT-LIN-BLU-M",
+        "attributes": {
+          "brand": "sutra",
+          "material": "linen",
+          "gender": "men",
+          "colour": "blue",
+          "size": "m"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Linen%20Shirt%0ABlue%20%C2%B7%20M"
+        ]
+      },
+      {
+        "sku": "SHIRT-LIN-BLU-L",
+        "attributes": {
+          "brand": "sutra",
+          "material": "linen",
+          "gender": "men",
+          "colour": "blue",
+          "size": "l"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Linen%20Shirt%0ABlue%20%C2%B7%20L"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "slim-fit-jeans",
+    "productTypeKey": "apparel",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Slim Fit Jeans",
+      "hi-IN": "स्लिम फ़िट जींस",
+      "de-DE": "Slim-Fit-Jeans"
+    },
+    "slug": {
+      "en": "slim-fit-jeans",
+      "de-DE": "slim-fit-jeans-herren"
+    },
+    "description": {
+      "en": "Stretch denim jeans in a slim fit with a mid rise. Waist sizes in inches.",
+      "de-DE": "Jeans aus Stretch-Denim in schmaler Passform mit mittlerer Leibhöhe. Bundweite in Zoll."
+    },
+    "categoryKeys": [
+      "men"
+    ],
+    "taxCategoryKey": "apparel",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-02-16T06:00:00Z",
+    "searchKeywords": [
+      "jeans",
+      "denim",
+      "trousers",
+      "menswear"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "JEANS-SLM-IND-30",
+        "attributes": {
+          "brand": "sutra",
+          "material": "denim",
+          "gender": "men",
+          "colour": "indigo",
+          "size": "30"
+        },
+        "images": [
+          "https://placehold.co/800x800/3F51B5/FFFFFF/png?text=Slim%20Fit%20Jeans%0AIndigo%20%C2%B7%2030"
+        ]
+      },
+      {
+        "sku": "JEANS-SLM-IND-32",
+        "attributes": {
+          "brand": "sutra",
+          "material": "denim",
+          "gender": "men",
+          "colour": "indigo",
+          "size": "32"
+        },
+        "images": [
+          "https://placehold.co/800x800/3F51B5/FFFFFF/png?text=Slim%20Fit%20Jeans%0AIndigo%20%C2%B7%2032"
+        ]
+      },
+      {
+        "sku": "JEANS-SLM-IND-34",
+        "attributes": {
+          "brand": "sutra",
+          "material": "denim",
+          "gender": "men",
+          "colour": "indigo",
+          "size": "34"
+        },
+        "images": [
+          "https://placehold.co/800x800/3F51B5/FFFFFF/png?text=Slim%20Fit%20Jeans%0AIndigo%20%C2%B7%2034"
+        ]
+      },
+      {
+        "sku": "JEANS-SLM-BLK-32",
+        "attributes": {
+          "brand": "sutra",
+          "material": "denim",
+          "gender": "men",
+          "colour": "black",
+          "size": "32"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Slim%20Fit%20Jeans%0ABlack%20%C2%B7%2032"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "wool-shawl",
+    "productTypeKey": "apparel",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Pashmina Wool Shawl",
+      "hi-IN": "पश्मीना ऊनी शॉल",
+      "de-DE": "Pashmina-Wollschal"
+    },
+    "slug": {
+      "en": "wool-shawl",
+      "de-DE": "pashmina-wollschal"
+    },
+    "description": {
+      "en": "A fine wool shawl woven in Kashmir, light enough to fold into a handbag and warm enough for a Delhi winter.",
+      "de-DE": "Ein feiner Wollschal aus Kaschmir: leicht genug für die Handtasche, warm genug für den Winter."
+    },
+    "categoryKeys": [
+      "women"
+    ],
+    "taxCategoryKey": "apparel",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-03-02T06:00:00Z",
+    "searchKeywords": [
+      "shawl",
+      "pashmina",
+      "winter",
+      "scarf",
+      "stole"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "SHAWL-WOOL-BGE",
+        "attributes": {
+          "brand": "sutra",
+          "material": "wool",
+          "gender": "women",
+          "colour": "beige"
+        },
+        "images": [
+          "https://placehold.co/800x800/D9C7A7/222222/png?text=Pashmina%20Wool%20Shawl%0ABeige"
+        ]
+      },
+      {
+        "sku": "SHAWL-WOOL-GRY",
+        "attributes": {
+          "brand": "sutra",
+          "material": "wool",
+          "gender": "women",
+          "colour": "grey"
+        },
+        "images": [
+          "https://placehold.co/800x800/9A9A9A/FFFFFF/png?text=Pashmina%20Wool%20Shawl%0AGrey"
+        ]
+      },
+      {
+        "sku": "SHAWL-WOOL-MRN",
+        "attributes": {
+          "brand": "sutra",
+          "material": "wool",
+          "gender": "women",
+          "colour": "maroon"
+        },
+        "images": [
+          "https://placehold.co/800x800/7B1E3A/FFFFFF/png?text=Pashmina%20Wool%20Shawl%0AMaroon"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "running-shoes",
+    "productTypeKey": "footwear",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Running Shoes",
+      "hi-IN": "रनिंग शूज़",
+      "de-DE": "Laufschuhe",
+      "en-GB": "Running Trainers"
+    },
+    "slug": {
+      "en": "running-shoes",
+      "de-DE": "laufschuhe",
+      "en-GB": "running-trainers"
+    },
+    "description": {
+      "en": "Lightweight running shoes with a breathable mesh upper and a cushioned sole. UK sizes.",
+      "de-DE": "Leichte Laufschuhe mit atmungsaktivem Mesh-Obermaterial und gedämpfter Sohle. Britische Größen."
+    },
+    "categoryKeys": [
+      "footwear",
+      "fitness"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-03-16T06:00:00Z",
+    "searchKeywords": [
+      "shoes",
+      "running",
+      "sneakers",
+      "trainers",
+      "sports"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "SHOE-RUN-BLK-7",
+        "attributes": {
+          "brand": "kairo",
+          "material": "mesh",
+          "gender": "unisex",
+          "colour": "black",
+          "size": "uk7"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Running%20Shoes%0ABlack%20%C2%B7%20UK7"
+        ]
+      },
+      {
+        "sku": "SHOE-RUN-BLK-8",
+        "attributes": {
+          "brand": "kairo",
+          "material": "mesh",
+          "gender": "unisex",
+          "colour": "black",
+          "size": "uk8"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Running%20Shoes%0ABlack%20%C2%B7%20UK8"
+        ]
+      },
+      {
+        "sku": "SHOE-RUN-BLK-9",
+        "attributes": {
+          "brand": "kairo",
+          "material": "mesh",
+          "gender": "unisex",
+          "colour": "black",
+          "size": "uk9"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Running%20Shoes%0ABlack%20%C2%B7%20UK9"
+        ]
+      },
+      {
+        "sku": "SHOE-RUN-BLU-8",
+        "attributes": {
+          "brand": "kairo",
+          "material": "mesh",
+          "gender": "unisex",
+          "colour": "blue",
+          "size": "uk8"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Running%20Shoes%0ABlue%20%C2%B7%20UK8"
+        ]
+      },
+      {
+        "sku": "SHOE-RUN-BLU-9",
+        "attributes": {
+          "brand": "kairo",
+          "material": "mesh",
+          "gender": "unisex",
+          "colour": "blue",
+          "size": "uk9"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Running%20Shoes%0ABlue%20%C2%B7%20UK9"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "leather-sandals",
+    "productTypeKey": "footwear",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Kolhapuri Leather Sandals",
+      "hi-IN": "कोल्हापुरी चमड़े की चप्पल",
+      "de-DE": "Kolhapuri-Ledersandalen"
+    },
+    "slug": {
+      "en": "leather-sandals",
+      "de-DE": "kolhapuri-ledersandalen"
+    },
+    "description": {
+      "en": "Hand-stitched Kolhapuri sandals in vegetable-tanned leather. UK sizes.",
+      "de-DE": "Handgenähte Kolhapuri-Sandalen aus pflanzlich gegerbtem Leder. Britische Größen."
+    },
+    "categoryKeys": [
+      "footwear"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk"
+    ],
+    "createdAt": "2026-03-30T06:00:00Z",
+    "searchKeywords": [
+      "sandals",
+      "chappal",
+      "kolhapuri",
+      "leather"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "SANDAL-KOL-BRN-6",
+        "attributes": {
+          "brand": "kairo",
+          "material": "leather",
+          "gender": "unisex",
+          "colour": "brown",
+          "size": "uk6"
+        },
+        "images": [
+          "https://placehold.co/800x800/8B5E3C/FFFFFF/png?text=Kolhapuri%20Leather%20Sandals%0AUK6"
+        ]
+      },
+      {
+        "sku": "SANDAL-KOL-BRN-7",
+        "attributes": {
+          "brand": "kairo",
+          "material": "leather",
+          "gender": "unisex",
+          "colour": "brown",
+          "size": "uk7"
+        },
+        "images": [
+          "https://placehold.co/800x800/8B5E3C/FFFFFF/png?text=Kolhapuri%20Leather%20Sandals%0AUK7"
+        ]
+      },
+      {
+        "sku": "SANDAL-KOL-BRN-8",
+        "attributes": {
+          "brand": "kairo",
+          "material": "leather",
+          "gender": "unisex",
+          "colour": "brown",
+          "size": "uk8"
+        },
+        "images": [
+          "https://placehold.co/800x800/8B5E3C/FFFFFF/png?text=Kolhapuri%20Leather%20Sandals%0AUK8"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "cotton-socks-3pack",
+    "productTypeKey": "apparel",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Cotton Socks (Pack of 3)",
+      "hi-IN": "सूती मोज़े (3 का पैक)",
+      "de-DE": "Baumwollsocken (3er-Pack)"
+    },
+    "slug": {
+      "en": "cotton-socks-3pack",
+      "de-DE": "baumwollsocken-3er-pack"
+    },
+    "description": {
+      "en": "Three pairs of combed-cotton ankle socks with a cushioned heel. One size fits UK 6 to 10. Buy two packs and the third is free.",
+      "de-DE": "Drei Paar Sneakersocken aus gekämmter Baumwolle mit gepolsterter Ferse. Einheitsgröße 39 bis 44. Beim Kauf von zwei Packungen ist die dritte gratis."
+    },
+    "categoryKeys": [
+      "men",
+      "fitness"
+    ],
+    "taxCategoryKey": "apparel",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-04-06T06:00:00Z",
+    "searchKeywords": [
+      "socks",
+      "cotton",
+      "multipack"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "SOCKS-COT-BLK",
+        "attributes": {
+          "brand": "khel",
+          "material": "cotton",
+          "gender": "unisex",
+          "colour": "black"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Cotton%20Socks%20%28Pack%20of%203%29%0ABlack"
+        ]
+      },
+      {
+        "sku": "SOCKS-COT-WHT",
+        "attributes": {
+          "brand": "khel",
+          "material": "cotton",
+          "gender": "unisex",
+          "colour": "white"
+        },
+        "images": [
+          "https://placehold.co/800x800/F4F1EA/222222/png?text=Cotton%20Socks%20%28Pack%20of%203%29%0AWhite"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "nova-5g-phone",
+    "productTypeKey": "electronics",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Voltix Nova 5G Smartphone",
+      "hi-IN": "वोल्टिक्स नोवा 5G स्मार्टफ़ोन",
+      "de-DE": "Voltix Nova 5G Smartphone"
+    },
+    "slug": {
+      "en": "nova-5g-phone",
+      "de-DE": "voltix-nova-5g-smartphone-de"
+    },
+    "description": {
+      "en": "A 6.5-inch 120 Hz AMOLED phone with a 50 MP camera, a 5000 mAh battery and dual 5G SIM. A one-year warranty is included.",
+      "de-DE": "Ein 6,5-Zoll-AMOLED-Smartphone mit 120 Hz, 50-MP-Kamera, 5000-mAh-Akku und Dual-SIM mit 5G. Ein Jahr Garantie inklusive.",
+      "hi-IN": "6.5 इंच का 120 Hz AMOLED डिस्प्ले, 50 MP कैमरा, 5000 mAh बैटरी और डुअल 5G सिम। एक साल की वारंटी शामिल।"
+    },
+    "categoryKeys": [
+      "mobiles"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-04-20T06:00:00Z",
+    "searchKeywords": [
+      "phone",
+      "mobile",
+      "smartphone",
+      "5g",
+      "android"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "PHONE-NOVA-BLK-128",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "black",
+          "storage": "128gb"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Voltix%20Nova%205G%20Smartphone%0ABlack%20%C2%B7%20128GB"
+        ]
+      },
+      {
+        "sku": "PHONE-NOVA-BLK-256",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "black",
+          "storage": "256gb"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Voltix%20Nova%205G%20Smartphone%0ABlack%20%C2%B7%20256GB"
+        ]
+      },
+      {
+        "sku": "PHONE-NOVA-BLU-128",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "blue",
+          "storage": "128gb"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Voltix%20Nova%205G%20Smartphone%0ABlue%20%C2%B7%20128GB"
+        ]
+      },
+      {
+        "sku": "PHONE-NOVA-BLU-256",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "blue",
+          "storage": "256gb"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Voltix%20Nova%205G%20Smartphone%0ABlue%20%C2%B7%20256GB"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "wireless-earbuds",
+    "productTypeKey": "electronics",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Voltix Buds Wireless Earbuds",
+      "hi-IN": "वोल्टिक्स बड्स वायरलेस ईयरबड्स",
+      "de-DE": "Voltix Buds Kabellose Ohrhörer"
+    },
+    "slug": {
+      "en": "wireless-earbuds",
+      "de-DE": "voltix-buds-kabellose-ohrhoerer"
+    },
+    "description": {
+      "en": "True wireless earbuds with active noise cancellation and 30 hours of battery life with the case.",
+      "de-DE": "True-Wireless-Ohrhörer mit aktiver Geräuschunterdrückung und 30 Stunden Akkulaufzeit mit Ladecase."
+    },
+    "categoryKeys": [
+      "audio"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-05-04T06:00:00Z",
+    "searchKeywords": [
+      "earbuds",
+      "earphones",
+      "headphones",
+      "bluetooth",
+      "wireless",
+      "audio"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "EARBUDS-BLK",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "black"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Voltix%20Buds%20Wireless%20Earbuds%0ABlack"
+        ]
+      },
+      {
+        "sku": "EARBUDS-WHT",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "white"
+        },
+        "images": [
+          "https://placehold.co/800x800/F4F1EA/222222/png?text=Voltix%20Buds%20Wireless%20Earbuds%0AWhite"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "bluetooth-speaker",
+    "productTypeKey": "electronics",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Voltix Boom Bluetooth Speaker",
+      "hi-IN": "वोल्टिक्स बूम ब्लूटूथ स्पीकर",
+      "de-DE": "Voltix Boom Bluetooth-Lautsprecher"
+    },
+    "slug": {
+      "en": "bluetooth-speaker",
+      "de-DE": "voltix-boom-bluetooth-lautsprecher"
+    },
+    "description": {
+      "en": "A splash-proof portable speaker with 12 hours of playback and a built-in microphone.",
+      "de-DE": "Ein spritzwassergeschützter, tragbarer Lautsprecher mit 12 Stunden Wiedergabe und eingebautem Mikrofon."
+    },
+    "categoryKeys": [
+      "audio"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-05-18T06:00:00Z",
+    "searchKeywords": [
+      "speaker",
+      "bluetooth",
+      "portable",
+      "audio",
+      "music"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "SPEAKER-BOOM-BLK",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "black"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Voltix%20Boom%20Bluetooth%20Speaker%0ABlack"
+        ]
+      },
+      {
+        "sku": "SPEAKER-BOOM-RED",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "red"
+        },
+        "images": [
+          "https://placehold.co/800x800/C2473F/FFFFFF/png?text=Voltix%20Boom%20Bluetooth%20Speaker%0ARed"
+        ]
+      },
+      {
+        "sku": "SPEAKER-BOOM-BLU",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "blue"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Voltix%20Boom%20Bluetooth%20Speaker%0ABlue"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "ultrabook-14",
+    "productTypeKey": "electronics",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Voltix Air 14 Laptop",
+      "hi-IN": "वोल्टिक्स एयर 14 लैपटॉप",
+      "de-DE": "Voltix Air 14 Notebook"
+    },
+    "slug": {
+      "en": "ultrabook-14",
+      "de-DE": "voltix-air-14-notebook"
+    },
+    "description": {
+      "en": "A 1.2 kg, 14-inch laptop with 16 GB of memory, a backlit keyboard and an all-day battery. A two-year warranty is included.",
+      "de-DE": "Ein 1,2 kg leichtes 14-Zoll-Notebook mit 16 GB Arbeitsspeicher, beleuchteter Tastatur und Akku für den ganzen Tag. Zwei Jahre Garantie inklusive."
+    },
+    "categoryKeys": [
+      "computers"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-06-01T06:00:00Z",
+    "searchKeywords": [
+      "laptop",
+      "notebook",
+      "ultrabook",
+      "computer"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "LAPTOP-AIR-GRY-256",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "24",
+          "colour": "grey",
+          "storage": "256gb"
+        },
+        "images": [
+          "https://placehold.co/800x800/9A9A9A/FFFFFF/png?text=Voltix%20Air%2014%20Laptop%0A256GB"
+        ]
+      },
+      {
+        "sku": "LAPTOP-AIR-GRY-512",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "24",
+          "colour": "grey",
+          "storage": "512gb"
+        },
+        "images": [
+          "https://placehold.co/800x800/9A9A9A/FFFFFF/png?text=Voltix%20Air%2014%20Laptop%0A512GB"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "smart-watch",
+    "productTypeKey": "electronics",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Voltix Pulse Smartwatch",
+      "hi-IN": "वोल्टिक्स पल्स स्मार्टवॉच",
+      "de-DE": "Voltix Pulse Smartwatch"
+    },
+    "slug": {
+      "en": "smart-watch",
+      "de-DE": "voltix-pulse-smartwatch-de"
+    },
+    "description": {
+      "en": "A fitness smartwatch with heart-rate tracking, built-in GPS and seven days of battery life.",
+      "de-DE": "Eine Fitness-Smartwatch mit Pulsmessung, integriertem GPS und sieben Tagen Akkulaufzeit."
+    },
+    "categoryKeys": [
+      "wearables",
+      "fitness"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-06-15T06:00:00Z",
+    "searchKeywords": [
+      "watch",
+      "smartwatch",
+      "fitness",
+      "wearable",
+      "tracker"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "WATCH-PULSE-BLK",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "black"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Voltix%20Pulse%20Smartwatch%0ABlack"
+        ]
+      },
+      {
+        "sku": "WATCH-PULSE-PNK",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "12",
+          "colour": "pink"
+        },
+        "images": [
+          "https://placehold.co/800x800/E8A1B5/222222/png?text=Voltix%20Pulse%20Smartwatch%0APink"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "usb-c-charger",
+    "productTypeKey": "electronics",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "65W USB-C Fast Charger",
+      "hi-IN": "65W USB-C फ़ास्ट चार्जर",
+      "de-DE": "65-W-USB-C-Schnellladegerät"
+    },
+    "slug": {
+      "en": "usb-c-charger",
+      "de-DE": "65w-usb-c-schnellladegeraet"
+    },
+    "description": {
+      "en": "A compact 65 W GaN charger with two USB-C ports and a 1 m cable. Six-month warranty.",
+      "de-DE": "Ein kompaktes 65-W-GaN-Ladegerät mit zwei USB-C-Anschlüssen und 1-m-Kabel. Sechs Monate Garantie."
+    },
+    "categoryKeys": [
+      "mobiles"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-06-29T06:00:00Z",
+    "searchKeywords": [
+      "charger",
+      "usb-c",
+      "adapter",
+      "fast charging",
+      "accessory"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "CHARGER-USBC-65W",
+        "attributes": {
+          "brand": "voltix",
+          "warranty-months": "6",
+          "colour": "white"
+        },
+        "images": [
+          "https://placehold.co/800x800/F4F1EA/222222/png?text=65W%20USB-C%20Fast%20Charger"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "mixer-grinder",
+    "productTypeKey": "home",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Rasoi 750W Mixer Grinder",
+      "hi-IN": "रसोई 750W मिक्सर ग्राइंडर",
+      "de-DE": "Rasoi 750-W-Mixer",
+      "en-GB": "Rasoi 750W Blender & Grinder"
+    },
+    "slug": {
+      "en": "mixer-grinder",
+      "de-DE": "rasoi-750w-mixer",
+      "en-GB": "rasoi-750w-blender-grinder"
+    },
+    "description": {
+      "en": "A 750 W mixer grinder with three stainless steel jars for wet grinding, dry grinding and chutney.",
+      "de-DE": "Ein 750-W-Mixer mit drei Edelstahlbehältern zum Nass- und Trockenmahlen und für Chutneys.",
+      "hi-IN": "गीली पिसाई, सूखी पिसाई और चटनी के लिए तीन स्टेनलेस स्टील जार वाला 750 वॉट का मिक्सर ग्राइंडर।"
+    },
+    "categoryKeys": [
+      "kitchen-appliances"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk"
+    ],
+    "createdAt": "2026-07-06T06:00:00Z",
+    "searchKeywords": [
+      "mixer",
+      "grinder",
+      "blender",
+      "kitchen",
+      "appliance"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "MIXER-750-WHT",
+        "attributes": {
+          "brand": "rasoi",
+          "material": "stainless-steel",
+          "colour": "white"
+        },
+        "images": [
+          "https://placehold.co/800x800/F4F1EA/222222/png?text=Rasoi%20750W%20Mixer%20Grinder%0AWhite"
+        ]
+      },
+      {
+        "sku": "MIXER-750-RED",
+        "attributes": {
+          "brand": "rasoi",
+          "material": "stainless-steel",
+          "colour": "red"
+        },
+        "images": [
+          "https://placehold.co/800x800/C2473F/FFFFFF/png?text=Rasoi%20750W%20Mixer%20Grinder%0ARed"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "pressure-cooker",
+    "productTypeKey": "home",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Rasoi Stainless Steel Pressure Cooker",
+      "hi-IN": "रसोई स्टेनलेस स्टील प्रेशर कुकर",
+      "de-DE": "Rasoi Edelstahl-Schnellkochtopf"
+    },
+    "slug": {
+      "en": "pressure-cooker",
+      "de-DE": "rasoi-edelstahl-schnellkochtopf"
+    },
+    "description": {
+      "en": "An induction-ready stainless steel pressure cooker with a tri-ply base and a safety valve.",
+      "de-DE": "Ein induktionsgeeigneter Schnellkochtopf aus Edelstahl mit Sandwichboden und Sicherheitsventil."
+    },
+    "categoryKeys": [
+      "cookware"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-07-13T06:00:00Z",
+    "searchKeywords": [
+      "cooker",
+      "pressure cooker",
+      "cookware",
+      "induction"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "COOKER-SS-3L",
+        "attributes": {
+          "brand": "rasoi",
+          "material": "stainless-steel",
+          "capacity": "3l"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Rasoi%20Stainless%20Steel%20Pressure%20Cooker%0A3L"
+        ]
+      },
+      {
+        "sku": "COOKER-SS-5L",
+        "attributes": {
+          "brand": "rasoi",
+          "material": "stainless-steel",
+          "capacity": "5l"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Rasoi%20Stainless%20Steel%20Pressure%20Cooker%0A5L"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "cast-iron-tawa",
+    "productTypeKey": "home",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Cast Iron Dosa Tawa",
+      "hi-IN": "कच्चे लोहे का डोसा तवा",
+      "de-DE": "Gusseiserne Dosa-Pfanne"
+    },
+    "slug": {
+      "en": "cast-iron-tawa",
+      "de-DE": "gusseiserne-dosa-pfanne"
+    },
+    "description": {
+      "en": "A pre-seasoned 30 cm cast iron tawa for dosa, roti and paratha. Works on gas and induction.",
+      "de-DE": "Eine eingebrannte 30-cm-Gusseisenpfanne für Dosa, Roti und Paratha. Für Gas und Induktion."
+    },
+    "categoryKeys": [
+      "cookware"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-07-20T06:00:00Z",
+    "searchKeywords": [
+      "tawa",
+      "pan",
+      "griddle",
+      "dosa",
+      "cast iron",
+      "cookware"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "TAWA-CI-30",
+        "attributes": {
+          "brand": "rasoi",
+          "material": "cast-iron",
+          "colour": "black"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Cast%20Iron%20Dosa%20Tawa"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "cotton-bedsheet",
+    "productTypeKey": "home",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Jaipuri Cotton Bedsheet Set",
+      "hi-IN": "जयपुरी सूती बेडशीट सेट",
+      "de-DE": "Jaipuri-Bettwäsche-Set aus Baumwolle"
+    },
+    "slug": {
+      "en": "cotton-bedsheet",
+      "de-DE": "jaipuri-bettwaesche-set"
+    },
+    "description": {
+      "en": "A 210-thread-count cotton bedsheet with two pillow covers, hand-block-printed in Jaipur.",
+      "de-DE": "Ein Bettlaken aus Baumwolle (Fadendichte 210) mit zwei Kissenbezügen, in Jaipur von Hand bedruckt."
+    },
+    "categoryKeys": [
+      "bedding"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-07-27T06:00:00Z",
+    "searchKeywords": [
+      "bedsheet",
+      "bedding",
+      "sheets",
+      "jaipuri",
+      "cotton"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BED-COT-BLU-Q",
+        "attributes": {
+          "brand": "ghar",
+          "material": "cotton",
+          "colour": "blue",
+          "size": "queen"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Jaipuri%20Cotton%20Bedsheet%20Set%0ABlue%20%C2%B7%20QUEEN"
+        ]
+      },
+      {
+        "sku": "BED-COT-BLU-K",
+        "attributes": {
+          "brand": "ghar",
+          "material": "cotton",
+          "colour": "blue",
+          "size": "king"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Jaipuri%20Cotton%20Bedsheet%20Set%0ABlue%20%C2%B7%20KING"
+        ]
+      },
+      {
+        "sku": "BED-COT-YLW-Q",
+        "attributes": {
+          "brand": "ghar",
+          "material": "cotton",
+          "colour": "yellow",
+          "size": "queen"
+        },
+        "images": [
+          "https://placehold.co/800x800/E7B200/222222/png?text=Jaipuri%20Cotton%20Bedsheet%20Set%0AYellow%20%C2%B7%20QUEEN"
+        ]
+      },
+      {
+        "sku": "BED-COT-YLW-K",
+        "attributes": {
+          "brand": "ghar",
+          "material": "cotton",
+          "colour": "yellow",
+          "size": "king"
+        },
+        "images": [
+          "https://placehold.co/800x800/E7B200/222222/png?text=Jaipuri%20Cotton%20Bedsheet%20Set%0AYellow%20%C2%B7%20KING"
+        ]
+      },
+      {
+        "sku": "BED-COT-PNK-K",
+        "attributes": {
+          "brand": "ghar",
+          "material": "cotton",
+          "colour": "pink",
+          "size": "king"
+        },
+        "images": [
+          "https://placehold.co/800x800/E8A1B5/222222/png?text=Jaipuri%20Cotton%20Bedsheet%20Set%0APink%20%C2%B7%20KING"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "cushion-cover-set",
+    "productTypeKey": "home",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Block Print Cushion Covers (Set of 5)",
+      "hi-IN": "ब्लॉक प्रिंट कुशन कवर (5 का सेट)",
+      "de-DE": "Kissenbezüge mit Blockdruck (5er-Set)"
+    },
+    "slug": {
+      "en": "cushion-cover-set",
+      "de-DE": "kissenbezuege-blockdruck-5er-set"
+    },
+    "description": {
+      "en": "Five 40 × 40 cm cotton cushion covers with a concealed zip. Cushions are not included.",
+      "de-DE": "Fünf Kissenbezüge aus Baumwolle, 40 × 40 cm, mit verdecktem Reißverschluss. Ohne Füllung."
+    },
+    "categoryKeys": [
+      "home-decor",
+      "bedding"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-08-03T06:00:00Z",
+    "searchKeywords": [
+      "cushion",
+      "pillow cover",
+      "home decor",
+      "block print"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "CUSHION-BLK-BGE",
+        "attributes": {
+          "brand": "ghar",
+          "material": "cotton",
+          "colour": "beige"
+        },
+        "images": [
+          "https://placehold.co/800x800/D9C7A7/222222/png?text=Block%20Print%20Cushion%20Covers%20%28Set%20of%205%29%0ABeige"
+        ]
+      },
+      {
+        "sku": "CUSHION-BLK-GRN",
+        "attributes": {
+          "brand": "ghar",
+          "material": "cotton",
+          "colour": "green"
+        },
+        "images": [
+          "https://placehold.co/800x800/7BA67A/FFFFFF/png?text=Block%20Print%20Cushion%20Covers%20%28Set%20of%205%29%0AGreen"
+        ]
+      },
+      {
+        "sku": "CUSHION-BLK-RED",
+        "attributes": {
+          "brand": "ghar",
+          "material": "cotton",
+          "colour": "red"
+        },
+        "images": [
+          "https://placehold.co/800x800/C2473F/FFFFFF/png?text=Block%20Print%20Cushion%20Covers%20%28Set%20of%205%29%0ARed"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "brass-diya-set",
+    "productTypeKey": "home",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Brass Diya Set (Pack of 4)",
+      "hi-IN": "पीतल के दीये (4 का सेट)",
+      "de-DE": "Messing-Öllampen (4er-Set)"
+    },
+    "slug": {
+      "en": "brass-diya-set",
+      "de-DE": "messing-oellampen-4er-set"
+    },
+    "description": {
+      "en": "Four hand-finished brass diyas for Diwali, puja and the dinner table.",
+      "de-DE": "Vier handgefertigte Öllampen aus Messing für Diwali, Andachten und die festliche Tafel.",
+      "hi-IN": "दिवाली, पूजा और खाने की मेज़ के लिए हाथ से तैयार किए गए पीतल के चार दीये।"
+    },
+    "categoryKeys": [
+      "home-decor"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-08-10T06:00:00Z",
+    "searchKeywords": [
+      "diya",
+      "lamp",
+      "diwali",
+      "festive",
+      "brass",
+      "puja"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "DIYA-BRASS-4",
+        "attributes": {
+          "brand": "ghar",
+          "material": "brass",
+          "colour": "yellow"
+        },
+        "images": [
+          "https://placehold.co/800x800/E7B200/222222/png?text=Brass%20Diya%20Set%20%28Pack%20of%204%29"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "aloe-face-wash",
+    "productTypeKey": "beauty",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Aranya Aloe Vera Face Wash",
+      "hi-IN": "अरण्य एलोवेरा फ़ेस वॉश",
+      "de-DE": "Aranya Aloe-vera-Waschgel"
+    },
+    "slug": {
+      "en": "aloe-face-wash",
+      "de-DE": "aranya-aloe-vera-waschgel"
+    },
+    "description": {
+      "en": "A soap-free daily face wash with aloe vera and neem for normal to oily skin.",
+      "de-DE": "Ein seifenfreies Waschgel für jeden Tag mit Aloe vera und Neem, für normale bis fettige Haut."
+    },
+    "categoryKeys": [
+      "skincare"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-08-17T06:00:00Z",
+    "searchKeywords": [
+      "face wash",
+      "cleanser",
+      "aloe",
+      "neem",
+      "skincare"
+    ],
+    "subscribable": true,
+    "variants": [
+      {
+        "sku": "FACEWASH-ALOE-100",
+        "attributes": {
+          "brand": "aranya",
+          "pack": "100ml"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Aranya%20Aloe%20Vera%20Face%20Wash%0A100ML"
+        ]
+      },
+      {
+        "sku": "FACEWASH-ALOE-200",
+        "attributes": {
+          "brand": "aranya",
+          "pack": "200ml"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Aranya%20Aloe%20Vera%20Face%20Wash%0A200ML"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "vitamin-c-serum",
+    "productTypeKey": "beauty",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Aranya Vitamin C Face Serum",
+      "hi-IN": "अरण्य विटामिन C फ़ेस सीरम",
+      "de-DE": "Aranya Vitamin-C-Gesichtsserum"
+    },
+    "slug": {
+      "en": "vitamin-c-serum",
+      "de-DE": "aranya-vitamin-c-gesichtsserum"
+    },
+    "description": {
+      "en": "A 30 ml face serum with 10% vitamin C and hyaluronic acid for brighter skin.",
+      "de-DE": "Ein Gesichtsserum (30 ml) mit 10 % Vitamin C und Hyaluronsäure für einen strahlenden Teint."
+    },
+    "categoryKeys": [
+      "skincare"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-08-24T06:00:00Z",
+    "searchKeywords": [
+      "serum",
+      "vitamin c",
+      "skincare",
+      "glow"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "SERUM-VITC-30",
+        "attributes": {
+          "brand": "aranya"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Aranya%20Vitamin%20C%20Face%20Serum"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "sandalwood-soap",
+    "productTypeKey": "beauty",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Aranya Sandalwood Soap (Pack of 3)",
+      "hi-IN": "अरण्य चंदन साबुन (3 का पैक)",
+      "de-DE": "Aranya Sandelholzseife (3er-Pack)"
+    },
+    "slug": {
+      "en": "sandalwood-soap",
+      "de-DE": "aranya-sandelholzseife-3er-pack"
+    },
+    "description": {
+      "en": "Three 125 g bars of handmade soap with Mysore sandalwood oil.",
+      "de-DE": "Drei handgemachte Seifenstücke zu je 125 g mit Sandelholzöl aus Mysore."
+    },
+    "categoryKeys": [
+      "bath-body"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-08-31T06:00:00Z",
+    "searchKeywords": [
+      "soap",
+      "sandalwood",
+      "chandan",
+      "bath",
+      "handmade"
+    ],
+    "subscribable": true,
+    "variants": [
+      {
+        "sku": "SOAP-SANDAL-3",
+        "attributes": {
+          "brand": "aranya"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Aranya%20Sandalwood%20Soap%20%28Pack%20of%203%29"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "assam-tea",
+    "productTypeKey": "grocery",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Chai Bagaan Assam Black Tea",
+      "hi-IN": "चाय बागान असम काली चाय",
+      "de-DE": "Chai Bagaan Assam Schwarztee"
+    },
+    "slug": {
+      "en": "assam-tea",
+      "de-DE": "chai-bagaan-assam-schwarztee"
+    },
+    "description": {
+      "en": "A strong, malty CTC black tea from Upper Assam. Brews a proper cup of chai.",
+      "de-DE": "Ein kräftiger, malziger CTC-Schwarztee aus Ober-Assam, ideal für Chai.",
+      "hi-IN": "ऊपरी असम की कड़क, माल्टी CTC काली चाय। एक बढ़िया कप चाय के लिए।"
+    },
+    "categoryKeys": [
+      "tea-coffee"
+    ],
+    "taxCategoryKey": "food",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-09-07T06:00:00Z",
+    "searchKeywords": [
+      "tea",
+      "chai",
+      "assam",
+      "black tea"
+    ],
+    "subscribable": true,
+    "variants": [
+      {
+        "sku": "TEA-ASM-250G",
+        "attributes": {
+          "brand": "chai-bagaan",
+          "organic": "false",
+          "pack": "250g"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Chai%20Bagaan%20Assam%20Black%20Tea%0A250G"
+        ]
+      },
+      {
+        "sku": "TEA-ASM-500G",
+        "attributes": {
+          "brand": "chai-bagaan",
+          "organic": "false",
+          "pack": "500g"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Chai%20Bagaan%20Assam%20Black%20Tea%0A500G"
+        ]
+      },
+      {
+        "sku": "TEA-ASM-1KG",
+        "attributes": {
+          "brand": "chai-bagaan",
+          "organic": "false",
+          "pack": "1kg"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Chai%20Bagaan%20Assam%20Black%20Tea%0A1KG"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "masala-chai",
+    "productTypeKey": "grocery",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Chai Bagaan Masala Chai",
+      "hi-IN": "चाय बागान मसाला चाय",
+      "de-DE": "Chai Bagaan Masala Chai"
+    },
+    "slug": {
+      "en": "masala-chai",
+      "de-DE": "chai-bagaan-masala-chai-de"
+    },
+    "description": {
+      "en": "Assam tea blended with cardamom, ginger, clove and cinnamon.",
+      "de-DE": "Assam-Tee mit Kardamom, Ingwer, Nelken und Zimt."
+    },
+    "categoryKeys": [
+      "tea-coffee"
+    ],
+    "taxCategoryKey": "food",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-09-14T06:00:00Z",
+    "searchKeywords": [
+      "tea",
+      "chai",
+      "masala",
+      "spiced tea"
+    ],
+    "subscribable": true,
+    "variants": [
+      {
+        "sku": "TEA-MASALA-250G",
+        "attributes": {
+          "brand": "chai-bagaan",
+          "organic": "false",
+          "pack": "250g"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Chai%20Bagaan%20Masala%20Chai%0A250G"
+        ]
+      },
+      {
+        "sku": "TEA-MASALA-500G",
+        "attributes": {
+          "brand": "chai-bagaan",
+          "organic": "false",
+          "pack": "500g"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Chai%20Bagaan%20Masala%20Chai%0A500G"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "filter-coffee",
+    "productTypeKey": "grocery",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "South Indian Filter Coffee",
+      "hi-IN": "दक्षिण भारतीय फ़िल्टर कॉफ़ी",
+      "de-DE": "Südindischer Filterkaffee"
+    },
+    "slug": {
+      "en": "filter-coffee",
+      "de-DE": "suedindischer-filterkaffee"
+    },
+    "description": {
+      "en": "An 80:20 blend of Chikkamagaluru coffee and chicory, ground for a traditional filter.",
+      "de-DE": "Eine 80:20-Mischung aus Kaffee aus Chikkamagaluru und Zichorie, gemahlen für den traditionellen Filter."
+    },
+    "categoryKeys": [
+      "tea-coffee"
+    ],
+    "taxCategoryKey": "food",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-09-21T06:00:00Z",
+    "searchKeywords": [
+      "coffee",
+      "filter coffee",
+      "kaapi",
+      "chicory"
+    ],
+    "subscribable": true,
+    "variants": [
+      {
+        "sku": "COFFEE-FILTER-250G",
+        "attributes": {
+          "brand": "chai-bagaan",
+          "organic": "false",
+          "pack": "250g"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=South%20Indian%20Filter%20Coffee%0A250G"
+        ]
+      },
+      {
+        "sku": "COFFEE-FILTER-500G",
+        "attributes": {
+          "brand": "chai-bagaan",
+          "organic": "false",
+          "pack": "500g"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=South%20Indian%20Filter%20Coffee%0A500G"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "basmati-rice",
+    "productTypeKey": "grocery",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Dharti Organics Basmati Rice",
+      "hi-IN": "धरती ऑर्गेनिक्स बासमती चावल",
+      "de-DE": "Dharti Organics Basmatireis"
+    },
+    "slug": {
+      "en": "basmati-rice",
+      "de-DE": "dharti-organics-basmatireis"
+    },
+    "description": {
+      "en": "Aged, long-grain organic basmati rice from the Himalayan foothills.",
+      "de-DE": "Gereifter Bio-Langkorn-Basmatireis vom Fuß des Himalaya."
+    },
+    "categoryKeys": [
+      "staples"
+    ],
+    "taxCategoryKey": "food",
+    "storeKeys": [
+      "shopcentral-in"
+    ],
+    "createdAt": "2026-09-28T06:00:00Z",
+    "searchKeywords": [
+      "rice",
+      "basmati",
+      "organic",
+      "staples"
+    ],
+    "subscribable": true,
+    "variants": [
+      {
+        "sku": "RICE-BAS-1KG",
+        "attributes": {
+          "brand": "dharti-organics",
+          "organic": "true",
+          "pack": "1kg"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Dharti%20Organics%20Basmati%20Rice%0A1KG"
+        ]
+      },
+      {
+        "sku": "RICE-BAS-5KG",
+        "attributes": {
+          "brand": "dharti-organics",
+          "organic": "true",
+          "pack": "5kg"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Dharti%20Organics%20Basmati%20Rice%0A5KG"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "turmeric-powder",
+    "productTypeKey": "grocery",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Dharti Organics Turmeric Powder",
+      "hi-IN": "धरती ऑर्गेनिक्स हल्दी पाउडर",
+      "de-DE": "Dharti Organics Kurkumapulver"
+    },
+    "slug": {
+      "en": "turmeric-powder",
+      "de-DE": "dharti-organics-kurkumapulver"
+    },
+    "description": {
+      "en": "Organic Lakadong turmeric, stone-ground, with a high curcumin content.",
+      "de-DE": "Bio-Kurkuma der Sorte Lakadong, steingemahlen, mit hohem Curcumingehalt."
+    },
+    "categoryKeys": [
+      "staples"
+    ],
+    "taxCategoryKey": "food",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-10-05T06:00:00Z",
+    "searchKeywords": [
+      "turmeric",
+      "haldi",
+      "spice",
+      "organic"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "TURMERIC-200G",
+        "attributes": {
+          "brand": "dharti-organics",
+          "organic": "true",
+          "pack": "200g"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Dharti%20Organics%20Turmeric%20Powder%0A200G"
+        ]
+      },
+      {
+        "sku": "TURMERIC-500G",
+        "attributes": {
+          "brand": "dharti-organics",
+          "organic": "true",
+          "pack": "500g"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Dharti%20Organics%20Turmeric%20Powder%0A500G"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "monsoon-letters",
+    "productTypeKey": "book",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "The Monsoon Letters",
+      "hi-IN": "द मॉनसून लेटर्स",
+      "de-DE": "The Monsoon Letters (englische Ausgabe)"
+    },
+    "slug": {
+      "en": "monsoon-letters",
+      "de-DE": "the-monsoon-letters-englisch"
+    },
+    "description": {
+      "en": "A novel by Anita Deshmukh. Three generations of a Konkan family, told through the letters they never sent.",
+      "de-DE": "Ein Roman von Anita Deshmukh. Drei Generationen einer Familie von der Konkan-Küste, erzählt in Briefen, die nie abgeschickt wurden. Englischsprachige Ausgabe."
+    },
+    "categoryKeys": [
+      "fiction"
+    ],
+    "taxCategoryKey": "books",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-10-12T06:00:00Z",
+    "searchKeywords": [
+      "novel",
+      "fiction",
+      "book",
+      "family saga"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BOOK-MONSOON-PB",
+        "attributes": {
+          "brand": "pustak-press",
+          "language": "english",
+          "author": "Anita Deshmukh",
+          "pages": "352",
+          "format": "paperback"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=The%20Monsoon%20Letters%0APaperback"
+        ]
+      },
+      {
+        "sku": "BOOK-MONSOON-HC",
+        "attributes": {
+          "brand": "pustak-press",
+          "language": "english",
+          "author": "Anita Deshmukh",
+          "pages": "352",
+          "format": "hardcover"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=The%20Monsoon%20Letters%0AHardcover"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "java-in-practice",
+    "productTypeKey": "book",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Java in Practice: Modern Java for Working Engineers",
+      "hi-IN": "जावा इन प्रैक्टिस",
+      "de-DE": "Java in Practice (englische Ausgabe)"
+    },
+    "slug": {
+      "en": "java-in-practice",
+      "de-DE": "java-in-practice-englisch"
+    },
+    "description": {
+      "en": "By R. Narayanan. Records, sealed types, streams and concurrency, taught through one commerce codebase.",
+      "de-DE": "Von R. Narayanan. Records, Sealed Types, Streams und Nebenläufigkeit, erklärt an einer durchgehenden Commerce-Codebasis. Englischsprachige Ausgabe."
+    },
+    "categoryKeys": [
+      "non-fiction"
+    ],
+    "taxCategoryKey": "books",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-10-19T06:00:00Z",
+    "searchKeywords": [
+      "java",
+      "programming",
+      "software",
+      "book",
+      "engineering"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BOOK-JAVA-PB",
+        "attributes": {
+          "brand": "pustak-press",
+          "language": "english",
+          "author": "R. Narayanan",
+          "pages": "512",
+          "format": "paperback"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Java%20in%20Practice%3A%20Modern%20Java%20for%20Working%20Engineers"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "lok-kathayein",
+    "productTypeKey": "book",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Lok Kathayein: Hindi Folk Tales",
+      "hi-IN": "लोक कथाएँ: बच्चों के लिए",
+      "de-DE": "Lok Kathayein: Hindi-Volksmärchen"
+    },
+    "slug": {
+      "en": "lok-kathayein",
+      "de-DE": "lok-kathayein-hindi-volksmaerchen"
+    },
+    "description": {
+      "en": "Twenty illustrated folk tales in Hindi for readers aged six to ten, by Kavita Joshi.",
+      "de-DE": "Zwanzig illustrierte Volksmärchen auf Hindi für Kinder von sechs bis zehn Jahren, von Kavita Joshi.",
+      "hi-IN": "कविता जोशी की बीस सचित्र लोक कथाएँ, छह से दस साल के पाठकों के लिए।"
+    },
+    "categoryKeys": [
+      "childrens-books"
+    ],
+    "taxCategoryKey": "books",
+    "storeKeys": [
+      "shopcentral-in"
+    ],
+    "createdAt": "2026-10-22T06:00:00Z",
+    "searchKeywords": [
+      "hindi",
+      "children",
+      "folk tales",
+      "kahaniyan",
+      "book"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BOOK-LOKKATHA-PB",
+        "attributes": {
+          "brand": "pustak-press",
+          "language": "hindi",
+          "author": "Kavita Joshi",
+          "pages": "96",
+          "format": "paperback"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Lok%20Kathayein%3A%20Hindi%20Folk%20Tales"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "der-lange-sommer",
+    "productTypeKey": "book",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Der lange Sommer (German edition)",
+      "hi-IN": "डेर लांगे ज़ोमर (जर्मन संस्करण)",
+      "de-DE": "Der lange Sommer"
+    },
+    "slug": {
+      "en": "der-lange-sommer",
+      "de-DE": "der-lange-sommer"
+    },
+    "description": {
+      "en": "A German-language novel by Jonas Albrecht about one summer on the Baltic coast.",
+      "de-DE": "Ein Roman von Jonas Albrecht über einen Sommer an der Ostsee."
+    },
+    "categoryKeys": [
+      "fiction"
+    ],
+    "taxCategoryKey": "books",
+    "storeKeys": [
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-10-24T06:00:00Z",
+    "searchKeywords": [
+      "roman",
+      "novel",
+      "german",
+      "book"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BOOK-SOMMER-PB",
+        "attributes": {
+          "brand": "pustak-press",
+          "language": "german",
+          "author": "Jonas Albrecht",
+          "pages": "288",
+          "format": "paperback"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Der%20lange%20Sommer%20%28German%20edition%29"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "yoga-mat",
+    "productTypeKey": "sports",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Khel Eco Yoga Mat 6 mm",
+      "hi-IN": "खेल ईको योगा मैट 6 मिमी",
+      "de-DE": "Khel Öko-Yogamatte 6 mm"
+    },
+    "slug": {
+      "en": "yoga-mat",
+      "de-DE": "khel-oeko-yogamatte-6mm"
+    },
+    "description": {
+      "en": "A 6 mm natural rubber mat with a non-slip surface and a carry strap.",
+      "de-DE": "Eine 6 mm starke Matte aus Naturkautschuk mit rutschfester Oberfläche und Tragegurt."
+    },
+    "categoryKeys": [
+      "yoga"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-10-26T06:00:00Z",
+    "searchKeywords": [
+      "yoga",
+      "mat",
+      "exercise",
+      "fitness"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "YOGA-MAT-GRN",
+        "attributes": {
+          "brand": "khel",
+          "material": "natural-rubber",
+          "colour": "green"
+        },
+        "images": [
+          "https://placehold.co/800x800/7BA67A/FFFFFF/png?text=Khel%20Eco%20Yoga%20Mat%206%20mm%0AGreen"
+        ]
+      },
+      {
+        "sku": "YOGA-MAT-PUR",
+        "attributes": {
+          "brand": "khel",
+          "material": "natural-rubber",
+          "colour": "purple"
+        },
+        "images": [
+          "https://placehold.co/800x800/7B5EA7/FFFFFF/png?text=Khel%20Eco%20Yoga%20Mat%206%20mm%0APurple"
+        ]
+      },
+      {
+        "sku": "YOGA-MAT-BLU",
+        "attributes": {
+          "brand": "khel",
+          "material": "natural-rubber",
+          "colour": "blue"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Khel%20Eco%20Yoga%20Mat%206%20mm%0ABlue"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "cricket-bat",
+    "productTypeKey": "sports",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Khel English Willow Cricket Bat",
+      "hi-IN": "खेल इंग्लिश विलो क्रिकेट बैट",
+      "de-DE": "Khel Cricketschläger aus englischer Weide"
+    },
+    "slug": {
+      "en": "cricket-bat",
+      "de-DE": "khel-cricketschlaeger"
+    },
+    "description": {
+      "en": "A grade 2 English willow bat with a full profile and a thick edge. Knocked in and ready to play.",
+      "de-DE": "Ein Schläger aus englischer Weide (Güteklasse 2) mit vollem Profil und kräftiger Kante. Eingespielt und spielbereit."
+    },
+    "categoryKeys": [
+      "cricket"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk"
+    ],
+    "createdAt": "2026-10-27T06:00:00Z",
+    "searchKeywords": [
+      "cricket",
+      "bat",
+      "willow",
+      "sports"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BAT-EW-SH",
+        "attributes": {
+          "brand": "khel",
+          "material": "english-willow",
+          "size": "short-handle"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Khel%20English%20Willow%20Cricket%20Bat%0ASHORT-HANDLE"
+        ]
+      },
+      {
+        "sku": "BAT-EW-LH",
+        "attributes": {
+          "brand": "khel",
+          "material": "english-willow",
+          "size": "long-handle"
+        },
+        "images": [
+          "https://placehold.co/800x800/6B7280/FFFFFF/png?text=Khel%20English%20Willow%20Cricket%20Bat%0ALONG-HANDLE"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "steel-water-bottle",
+    "productTypeKey": "sports",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Insulated Steel Water Bottle 1 L",
+      "hi-IN": "इंसुलेटेड स्टील पानी की बोतल 1 लीटर",
+      "de-DE": "Isolierte Edelstahl-Trinkflasche 1 l"
+    },
+    "slug": {
+      "en": "steel-water-bottle",
+      "de-DE": "isolierte-edelstahl-trinkflasche-1l"
+    },
+    "description": {
+      "en": "A double-walled bottle that keeps water cold for 24 hours and chai hot for 12.",
+      "de-DE": "Eine doppelwandige Flasche: 24 Stunden kalt, 12 Stunden heiß."
+    },
+    "categoryKeys": [
+      "fitness"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-10-28T06:00:00Z",
+    "searchKeywords": [
+      "bottle",
+      "flask",
+      "water bottle",
+      "steel",
+      "insulated"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BOTTLE-STEEL-BLK",
+        "attributes": {
+          "brand": "khel",
+          "material": "stainless-steel",
+          "colour": "black"
+        },
+        "images": [
+          "https://placehold.co/800x800/222222/FFFFFF/png?text=Insulated%20Steel%20Water%20Bottle%201%20L%0ABlack"
+        ]
+      },
+      {
+        "sku": "BOTTLE-STEEL-BLU",
+        "attributes": {
+          "brand": "khel",
+          "material": "stainless-steel",
+          "colour": "blue"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Insulated%20Steel%20Water%20Bottle%201%20L%0ABlue"
+        ]
+      },
+      {
+        "sku": "BOTTLE-STEEL-PNK",
+        "attributes": {
+          "brand": "khel",
+          "material": "stainless-steel",
+          "colour": "pink"
+        },
+        "images": [
+          "https://placehold.co/800x800/E8A1B5/222222/png?text=Insulated%20Steel%20Water%20Bottle%201%20L%0APink"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "monsoon-raincoat",
+    "productTypeKey": "apparel",
+    "status": "DRAFT",
+    "name": {
+      "en": "Monsoon Raincoat",
+      "hi-IN": "मॉनसून रेनकोट",
+      "de-DE": "Monsun-Regenmantel"
+    },
+    "slug": {
+      "en": "monsoon-raincoat",
+      "de-DE": "monsun-regenmantel"
+    },
+    "description": {
+      "en": "A packable raincoat for the 2027 monsoon. Not yet on sale: status DRAFT.",
+      "de-DE": "Ein verstaubarer Regenmantel für den Monsun 2027. Noch nicht im Verkauf (Status DRAFT)."
+    },
+    "categoryKeys": [
+      "men"
+    ],
+    "taxCategoryKey": "apparel",
+    "storeKeys": [
+      "shopcentral-in"
+    ],
+    "createdAt": "2026-11-01T06:00:00Z",
+    "searchKeywords": [
+      "raincoat",
+      "monsoon"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "RAINCOAT-MON-BLU-M",
+        "attributes": {
+          "brand": "sutra",
+          "material": "cotton",
+          "gender": "unisex",
+          "colour": "blue",
+          "size": "m"
+        },
+        "images": [
+          "https://placehold.co/800x800/5B7DB1/FFFFFF/png?text=Monsoon%20Raincoat%0ABlue%20%C2%B7%20M"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "festive-lantern-2025",
+    "productTypeKey": "home",
+    "status": "ARCHIVED",
+    "name": {
+      "en": "Festive Paper Lantern 2025",
+      "hi-IN": "त्योहारी कंदील 2025",
+      "de-DE": "Festliche Papierlaterne 2025"
+    },
+    "slug": {
+      "en": "festive-lantern-2025",
+      "de-DE": "festliche-papierlaterne-2025"
+    },
+    "description": {
+      "en": "Last year's Diwali lantern. No longer sold: status ARCHIVED.",
+      "de-DE": "Die Diwali-Laterne des Vorjahres. Nicht mehr im Verkauf (Status ARCHIVED)."
+    },
+    "categoryKeys": [
+      "home-decor"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in"
+    ],
+    "createdAt": "2025-09-15T06:00:00Z",
+    "searchKeywords": [
+      "lantern",
+      "kandil",
+      "diwali"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "LANTERN-2025-RED",
+        "attributes": {
+          "brand": "ghar",
+          "colour": "red"
+        },
+        "images": [
+          "https://placehold.co/800x800/C2473F/FFFFFF/png?text=Festive%20Paper%20Lantern%202025"
+        ]
+      }
+    ]
+  },
+  {
+    "key": "festive-home-bundle",
+    "productTypeKey": "bundle",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Festive Home Bundle",
+      "hi-IN": "फ़ेस्टिव होम कॉम्बो",
+      "de-DE": "Festliches Wohn-Set"
+    },
+    "slug": {
+      "en": "festive-home-bundle",
+      "de-DE": "festliches-wohn-set"
+    },
+    "description": {
+      "en": "A king-size Jaipuri bedsheet set, five cushion covers and four brass diyas: the house is ready for guests.",
+      "de-DE": "Ein Jaipuri-Bettwäsche-Set (King), fünf Kissenbezüge und vier Öllampen aus Messing: Das Haus ist bereit für Gäste."
+    },
+    "categoryKeys": [
+      "bundles"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-10-01T06:00:00Z",
+    "searchKeywords": [
+      "bundle",
+      "combo",
+      "festive",
+      "diwali",
+      "home"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BUNDLE-FESTIVE-HOME",
+        "attributes": {},
+        "images": [
+          "https://placehold.co/800x800/8E6C3A/FFFFFF/png?text=Festive%20Home%20Bundle%0ABundle"
+        ]
+      }
+    ],
+    "bundle": {
+      "components": [
+        {
+          "productKey": "cotton-bedsheet",
+          "sku": "BED-COT-BLU-K",
+          "quantity": 1
+        },
+        {
+          "productKey": "cushion-cover-set",
+          "sku": "CUSHION-BLK-BGE",
+          "quantity": 1
+        },
+        {
+          "productKey": "brass-diya-set",
+          "sku": "DIYA-BRASS-4",
+          "quantity": 1
+        }
+      ],
+      "savings": [
+        {
+          "currencyCode": "INR",
+          "centAmount": 30000
+        },
+        {
+          "currencyCode": "GBP",
+          "centAmount": 400
+        },
+        {
+          "currencyCode": "EUR",
+          "centAmount": 500
+        }
+      ]
+    }
+  },
+  {
+    "key": "chai-lovers-bundle",
+    "productTypeKey": "bundle",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Chai Lovers Bundle",
+      "hi-IN": "चाय प्रेमी कॉम्बो",
+      "de-DE": "Chai-Liebhaber-Set"
+    },
+    "slug": {
+      "en": "chai-lovers-bundle",
+      "de-DE": "chai-liebhaber-set"
+    },
+    "description": {
+      "en": "500 g of Assam black tea and two 250 g packs of masala chai.",
+      "de-DE": "500 g Assam-Schwarztee und zwei Packungen Masala Chai zu je 250 g."
+    },
+    "categoryKeys": [
+      "bundles"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-10-02T06:00:00Z",
+    "searchKeywords": [
+      "bundle",
+      "combo",
+      "tea",
+      "chai"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BUNDLE-CHAI-LOVERS",
+        "attributes": {},
+        "images": [
+          "https://placehold.co/800x800/8E6C3A/FFFFFF/png?text=Chai%20Lovers%20Bundle%0ABundle"
+        ]
+      }
+    ],
+    "bundle": {
+      "components": [
+        {
+          "productKey": "assam-tea",
+          "sku": "TEA-ASM-500G",
+          "quantity": 1
+        },
+        {
+          "productKey": "masala-chai",
+          "sku": "TEA-MASALA-250G",
+          "quantity": 2
+        }
+      ],
+      "savings": [
+        {
+          "currencyCode": "INR",
+          "centAmount": 10000
+        },
+        {
+          "currencyCode": "GBP",
+          "centAmount": 150
+        },
+        {
+          "currencyCode": "EUR",
+          "centAmount": 200
+        }
+      ]
+    }
+  },
+  {
+    "key": "phone-starter-bundle",
+    "productTypeKey": "bundle",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Phone Starter Bundle",
+      "hi-IN": "फ़ोन स्टार्टर कॉम्बो",
+      "de-DE": "Smartphone-Starter-Set"
+    },
+    "slug": {
+      "en": "phone-starter-bundle",
+      "de-DE": "smartphone-starter-set"
+    },
+    "description": {
+      "en": "The Nova 5G (black, 128 GB) with the 65 W charger and a pair of Voltix Buds.",
+      "de-DE": "Das Nova 5G (Schwarz, 128 GB) mit dem 65-W-Ladegerät und den Voltix Buds."
+    },
+    "categoryKeys": [
+      "bundles"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-10-03T06:00:00Z",
+    "searchKeywords": [
+      "bundle",
+      "combo",
+      "phone",
+      "starter"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BUNDLE-PHONE-STARTER",
+        "attributes": {},
+        "images": [
+          "https://placehold.co/800x800/8E6C3A/FFFFFF/png?text=Phone%20Starter%20Bundle%0ABundle"
+        ]
+      }
+    ],
+    "bundle": {
+      "components": [
+        {
+          "productKey": "nova-5g-phone",
+          "sku": "PHONE-NOVA-BLK-128",
+          "quantity": 1
+        },
+        {
+          "productKey": "usb-c-charger",
+          "sku": "CHARGER-USBC-65W",
+          "quantity": 1
+        },
+        {
+          "productKey": "wireless-earbuds",
+          "sku": "EARBUDS-BLK",
+          "quantity": 1
+        }
+      ],
+      "savings": [
+        {
+          "currencyCode": "INR",
+          "centAmount": 150000
+        },
+        {
+          "currencyCode": "GBP",
+          "centAmount": 2000
+        },
+        {
+          "currencyCode": "EUR",
+          "centAmount": 2000
+        }
+      ]
+    }
+  },
+  {
+    "key": "yoga-starter-bundle",
+    "productTypeKey": "bundle",
+    "status": "PUBLISHED",
+    "name": {
+      "en": "Yoga Starter Bundle",
+      "hi-IN": "योग स्टार्टर कॉम्बो",
+      "de-DE": "Yoga-Starter-Set"
+    },
+    "slug": {
+      "en": "yoga-starter-bundle",
+      "de-DE": "yoga-starter-set"
+    },
+    "description": {
+      "en": "A green yoga mat, a blue steel bottle and a pack of black cotton socks.",
+      "de-DE": "Eine grüne Yogamatte, eine blaue Edelstahlflasche und ein Pack schwarze Baumwollsocken."
+    },
+    "categoryKeys": [
+      "bundles"
+    ],
+    "taxCategoryKey": "standard",
+    "storeKeys": [
+      "shopcentral-in",
+      "shopcentral-uk",
+      "shopcentral-de"
+    ],
+    "createdAt": "2026-10-04T06:00:00Z",
+    "searchKeywords": [
+      "bundle",
+      "combo",
+      "yoga",
+      "fitness"
+    ],
+    "subscribable": false,
+    "variants": [
+      {
+        "sku": "BUNDLE-YOGA-STARTER",
+        "attributes": {},
+        "images": [
+          "https://placehold.co/800x800/8E6C3A/FFFFFF/png?text=Yoga%20Starter%20Bundle%0ABundle"
+        ]
+      }
+    ],
+    "bundle": {
+      "components": [
+        {
+          "productKey": "yoga-mat",
+          "sku": "YOGA-MAT-GRN",
+          "quantity": 1
+        },
+        {
+          "productKey": "steel-water-bottle",
+          "sku": "BOTTLE-STEEL-BLU",
+          "quantity": 1
+        },
+        {
+          "productKey": "cotton-socks-3pack",
+          "sku": "SOCKS-COT-BLK",
+          "quantity": 1
+        }
+      ],
+      "savings": [
+        {
+          "currencyCode": "INR",
+          "centAmount": 20000
+        },
+        {
+          "currencyCode": "GBP",
+          "centAmount": 300
+        },
+        {
+          "currencyCode": "EUR",
+          "centAmount": 300
+        }
+      ]
+    }
+  }
+]

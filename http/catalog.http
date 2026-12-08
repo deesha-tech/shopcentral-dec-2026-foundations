@@ -1,0 +1,62 @@
+# CJ-03 · the catalogue in memory. Run the server first:  ./mvnw -q compile exec:java
+# Prices are base prices in the store's currency (or priceCurrency); CJ-04 selects the shopper's price.
+
+@host = http://localhost:8080
+@inWeb = locale=en-IN&priceCurrency=INR&priceCountry=IN&priceChannel=in-web
+
+### The first page, newest first (Lab 5): steel-water-bottle, cricket-bat, yoga-mat. total 38, offset 0, limit 3.
+GET {{host}}/api/products?store=shopcentral-in&{{inWeb}}&size=3
+
+### The second page: offset 3.
+GET {{host}}/api/products?store=shopcentral-in&{{inWeb}}&size=3&page=1
+
+### Cheapest first; equal prices come out by key. Unpriced products (der-lange-sommer has no INR price) last.
+GET {{host}}/api/products?{{inWeb}}&sort=price,asc&size=5
+
+### The storefront's form of the same sort: a space instead of the comma.
+GET {{host}}/api/products?{{inWeb}}&sort=price%20desc&size=5
+
+### By name in German, case-insensitive (a Collator).
+GET {{host}}/api/products?locale=de-DE&sort=name.de-DE&size=5
+
+### A category filter covers the subtree: fashion includes men, men-ethnic-wear, women and footwear.
+GET {{host}}/api/products?category=fashion&size=100
+
+### One product by key: the PDP headline with its base price.
+GET {{host}}/api/products/wireless-earbuds?{{inWeb}}
+
+### The same product in the German store: German text, a EUR price.
+GET {{host}}/api/products/cotton-kurta?store=shopcentral-de
+
+### An in-store read of a product the store does not sell. Expect 404.
+GET {{host}}/api/products/der-lange-sommer?store=shopcentral-in
+
+### A German slug from an English page: the kurta, with its English slug (Lab 3).
+GET {{host}}/api/products/by-slug/baumwoll-kurta?locale=en-IN
+
+### No product has this slug. Expect 404.
+GET {{host}}/api/products/by-slug/kurta-xyz?locale=en-IN
+
+### The variant matrix: axes Colour and Size, five variants, each with its price.
+GET {{host}}/api/products/cotton-kurta/variants?{{inWeb}}
+
+### A bundle: ₹449 + 2 × ₹299 = ₹1,047, less the ₹100 saving = ₹947.
+GET {{host}}/api/products/chai-lovers-bundle/bundle?{{inWeb}}
+
+### The category tree in German (Lab 4): 8 roots in order-hint order.
+GET {{host}}/api/categories?locale=de-DE
+
+### A category's products, its whole subtree, each once.
+GET {{host}}/api/categories/fashion/products?size=100
+
+### Invalid queries: 422 for a sort nobody offers, a size out of range, an unknown category; 400 for text.
+GET {{host}}/api/products?sort=popularity
+
+###
+GET {{host}}/api/products?size=500
+
+###
+GET {{host}}/api/products?category=garden
+
+###
+GET {{host}}/api/products?page=two
