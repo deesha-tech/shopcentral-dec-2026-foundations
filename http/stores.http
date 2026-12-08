@@ -10,7 +10,7 @@ Accept: application/json
 GET {{host}}/api/stores/shopcentral-de
 Accept: application/json
 
-### The Indian store. Its name has a Hindi translation, but the API answers in the default language for now.
+### The Indian store, with a Hindi name among its translations.
 GET {{host}}/api/stores/shopcentral-in
 Accept: application/json
 

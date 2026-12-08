@@ -1,0 +1,19 @@
+# CJ-03 · the store context. Run the server first:  ./mvnw -q compile exec:java
+
+@host = http://localhost:8080
+
+### The German store: languages, countries, currency, time zone, web shop and stock locations. Expect 200.
+GET {{host}}/api/store-context?store=shopcentral-de
+Accept: application/json
+
+### The Indian store: one warehouse, then two pickup stores.
+GET {{host}}/api/store-context?store=shopcentral-in
+Accept: application/json
+
+### No store: the default store, shopcentral-in.
+GET {{host}}/api/store-context
+Accept: application/json
+
+### An unknown store never fails: it falls back to shopcentral-in. Expect 200.
+GET {{host}}/api/store-context?store=shopcentral-mars
+Accept: application/json

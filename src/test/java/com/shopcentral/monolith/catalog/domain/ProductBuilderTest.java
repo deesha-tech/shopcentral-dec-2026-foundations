@@ -1,7 +1,6 @@
 package com.shopcentral.monolith.catalog.domain;
 
 import com.shopcentral.monolith.shared.domain.LocalizedString;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.Map;
@@ -14,7 +13,6 @@ import static org.assertj.core.api.Assertions.assertThatNullPointerException;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** Lab 4: a product is built once, checked once, and never changes afterwards. */
-@Disabled("enable in Lab 4")
 class ProductBuilderTest {
 
     @Test

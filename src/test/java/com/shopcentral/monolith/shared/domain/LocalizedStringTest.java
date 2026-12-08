@@ -1,6 +1,5 @@
 package com.shopcentral.monolith.shared.domain;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
@@ -13,7 +12,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /** Lab 3: text in several languages, with a fallback that never fails. */
-@Disabled("enable in Lab 3")
 class LocalizedStringTest {
 
     private static final LocalizedString KURTA = LocalizedString.of(ordered(

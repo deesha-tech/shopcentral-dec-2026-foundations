@@ -46,8 +46,22 @@ public final class Sku {
         return value;
     }
 
-    // TODO(lab-5.1): EqualityContractTest finds that Sku.of("abc") does not equal Sku.of("ABC"): this class still
-    //  inherits identity equality from Object. Override equals and hashCode, both on value.
+    @Override
+    public boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (!(other instanceof Sku)) {
+            return false;
+        }
+        Sku that = (Sku) other;
+        return value.equals(that.value);
+    }
+
+    @Override
+    public int hashCode() {
+        return value.hashCode();
+    }
 
     @Override
     public String toString() {

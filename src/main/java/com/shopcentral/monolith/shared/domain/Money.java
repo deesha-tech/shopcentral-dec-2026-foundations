@@ -23,9 +23,14 @@ public record Money(BigDecimal amount, Currency currency) implements Comparable<
     public static final RoundingMode ROUNDING = RoundingMode.HALF_EVEN;
 
     public Money {
-        // TODO(lab-2.1): refuse a null amount or currency. Then refuse an amount with more decimal places than
-        //  currency.getDefaultFractionDigits() (compare amount.stripTrailingZeros().scale()), and set the scale
-        //  with amount = amount.setScale(digits, RoundingMode.UNNECESSARY).
+        Objects.requireNonNull(amount, "amount");
+        Objects.requireNonNull(currency, "currency");
+        int digits = currency.getDefaultFractionDigits();
+        if (amount.stripTrailingZeros().scale() > digits) {
+            throw new IllegalArgumentException(currency + " has " + digits + " decimal places, so " + amount
+                    + " would have to be rounded. Round it explicitly first.");
+        }
+        amount = amount.setScale(digits, RoundingMode.UNNECESSARY);
     }
 
     public static Money of(String amount, String currencyCode) {
@@ -40,34 +45,31 @@ public record Money(BigDecimal amount, Currency currency) implements Comparable<
         return new Money(BigDecimal.ZERO, currency);
     }
 
-    // TODO(lab-2.2): plus and minus. Call requireSameCurrency(other) first, then return a new Money.
     public Money plus(Money other) {
-        throw new UnsupportedOperationException("TODO(lab-2.2)");
+        requireSameCurrency(other);
+        return new Money(amount.add(other.amount), currency);
     }
 
     public Money minus(Money other) {
-        throw new UnsupportedOperationException("TODO(lab-2.2)");
+        requireSameCurrency(other);
+        return new Money(amount.subtract(other.amount), currency);
     }
 
     /** A line of {@code quantity} units. Exact, so it never rounds. */
     public Money times(int quantity) {
-        // TODO(lab-2.3): multiply by BigDecimal.valueOf(quantity). An integer quantity never needs rounding.
-        throw new UnsupportedOperationException("TODO(lab-2.3)");
+        return new Money(amount.multiply(BigDecimal.valueOf(quantity)), currency);
     }
 
     /** A weighed or measured quantity, such as 1.250 kg at a price per kg. Rounded to the currency. */
     public Money times(BigDecimal quantity) {
         Objects.requireNonNull(quantity, "quantity");
-        // TODO(lab-2.3): multiply, then round explicitly with setScale(scale(), ROUNDING).
-        throw new UnsupportedOperationException("TODO(lab-2.3)");
+        return new Money(amount.multiply(quantity).setScale(scale(), ROUNDING), currency);
     }
 
     /** {@code percent} per cent of this amount, such as 18 for GST at 18% or 12.5 for a discount. Rounded. */
     public Money percent(BigDecimal percent) {
         Objects.requireNonNull(percent, "percent");
-        // TODO(lab-2.4): multiply by percent, then divide by 100 with a scale and a rounding mode. A divide
-        //  without both throws ArithmeticException on a result such as 1/3.
-        throw new UnsupportedOperationException("TODO(lab-2.4)");
+        return new Money(amount.multiply(percent).divide(BigDecimal.valueOf(100), scale(), ROUNDING), currency);
     }
 
     public boolean isZero() {
@@ -80,11 +82,14 @@ public record Money(BigDecimal amount, Currency currency) implements Comparable<
 
     @Override
     public int compareTo(Money other) {
-        // TODO(lab-2.5): refuse another currency, then compare the amounts with BigDecimal.compareTo.
-        throw new UnsupportedOperationException("TODO(lab-2.5)");
+        requireSameCurrency(other);
+        return amount.compareTo(other.amount);
     }
 
-    // TODO(lab-2.5): override toString() to read "INR 2499.00": the currency code, a space, amount.toPlainString().
+    @Override
+    public String toString() {
+        return currency.getCurrencyCode() + " " + amount.toPlainString();
+    }
 
     private int scale() {
         return currency.getDefaultFractionDigits();

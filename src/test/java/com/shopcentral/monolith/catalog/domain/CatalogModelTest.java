@@ -1,7 +1,6 @@
 package com.shopcentral.monolith.catalog.domain;
 
 import com.shopcentral.monolith.shared.domain.LocalizedString;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.HashMap;
@@ -13,7 +12,6 @@ import static org.assertj.core.api.Assertions.assertThatNullPointerException;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** Lab 1: classes or records. Variant and Category are values; Product has an identity. */
-@Disabled("enable in Lab 1")
 class CatalogModelTest {
 
     private static final LocalizedString FASHION = LocalizedString.of("en", "Fashion");

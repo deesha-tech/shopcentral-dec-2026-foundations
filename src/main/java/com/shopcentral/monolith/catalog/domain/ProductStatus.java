@@ -6,18 +6,36 @@ package com.shopcentral.monolith.catalog.domain;
  */
 public enum ProductStatus {
 
-    // TODO(lab-6.1): give each constant its visibility through a constructor argument, DRAFT(false),
-    //  PUBLISHED(true), ARCHIVED(false), stored in a final field. Then make canMoveTo abstract and give each
-    //  constant a body: DRAFT may go to PUBLISHED or ARCHIVED, PUBLISHED to DRAFT or ARCHIVED, ARCHIVED to DRAFT.
-    DRAFT,
-    PUBLISHED,
-    ARCHIVED;
+    DRAFT(false) {
+        @Override
+        public boolean canMoveTo(ProductStatus next) {
+            return next == PUBLISHED || next == ARCHIVED;
+        }
+    },
+
+    PUBLISHED(true) {
+        @Override
+        public boolean canMoveTo(ProductStatus next) {
+            return next == DRAFT || next == ARCHIVED;
+        }
+    },
+
+    ARCHIVED(false) {
+        @Override
+        public boolean canMoveTo(ProductStatus next) {
+            return next == DRAFT;
+        }
+    };
+
+    private final boolean visibleInStorefront;
+
+    ProductStatus(boolean visibleInStorefront) {
+        this.visibleInStorefront = visibleInStorefront;
+    }
 
     public boolean isVisibleInStorefront() {
-        throw new UnsupportedOperationException("TODO(lab-6.1)");
+        return visibleInStorefront;
     }
 
-    public boolean canMoveTo(ProductStatus next) {
-        throw new UnsupportedOperationException("TODO(lab-6.1)");
-    }
+    public abstract boolean canMoveTo(ProductStatus next);
 }

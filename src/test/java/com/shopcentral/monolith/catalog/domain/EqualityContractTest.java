@@ -1,7 +1,6 @@
 package com.shopcentral.monolith.catalog.domain;
 
 import com.shopcentral.monolith.shared.domain.Money;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.HashSet;
@@ -16,7 +15,6 @@ import static org.assertj.core.api.Assertions.assertThat;
  * Lab 5: the equals, hashCode and toString contract, proved. Values are equal when their data is; an entity is
  * equal when its identity is.
  */
-@Disabled("enable in Lab 5")
 class EqualityContractTest {
 
     @Test

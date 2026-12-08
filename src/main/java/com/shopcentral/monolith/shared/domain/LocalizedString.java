@@ -46,11 +46,20 @@ public record LocalizedString(Map<Locale, String> values) {
     /** The best text for {@code requested}. Never null. */
     public String resolve(Locale requested) {
         Objects.requireNonNull(requested, "requested");
-        // TODO(lab-3.1): return the exact match, values.get(requested), if there is one.
-        // TODO(lab-3.2): then the bare language: values.get(Locale.forLanguageTag(requested.getLanguage())).
-        // TODO(lab-3.3): then the first entry with the same language in another region, and last of all the
-        //  first entry, which is the source language.
-        throw new UnsupportedOperationException("TODO(lab-3.1)");
+        String exact = values.get(requested);
+        if (exact != null) {
+            return exact;
+        }
+        String bareLanguage = values.get(Locale.forLanguageTag(requested.getLanguage()));
+        if (bareLanguage != null) {
+            return bareLanguage;
+        }
+        for (Map.Entry<Locale, String> entry : values.entrySet()) {
+            if (entry.getKey().getLanguage().equals(requested.getLanguage())) {
+                return entry.getValue();
+            }
+        }
+        return values.values().iterator().next();
     }
 
     /** {@link #resolve(Locale)} for a language tag such as {@code "en-IN"}. */

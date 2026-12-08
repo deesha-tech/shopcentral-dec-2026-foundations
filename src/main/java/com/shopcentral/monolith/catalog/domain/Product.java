@@ -16,8 +16,6 @@ import java.util.Set;
  * <p>Immutable. Build one with {@link #builder()}; change one with {@link #withStatus} or {@link #toBuilder()},
  * which return a new product.
  */
-// TODO(lab-1.3): compare this class with your Variant record. List what the record generates that this class
-//  has to write by hand, then write one sentence on why Product stays a class. Keep the answer for the review.
 public final class Product {
 
     private final String key;
@@ -31,10 +29,8 @@ public final class Product {
         this.key = builder.key;
         this.name = builder.name;
         this.slug = builder.slug;
-        // TODO(lab-4.1): these two lines share the builder's lists, so a later builder.variant(...) changes this
-        //  product. Take defensive copies with List.copyOf, which are also unmodifiable.
-        this.categoryKeys = builder.categoryKeys;
-        this.variants = builder.variants;
+        this.categoryKeys = List.copyOf(builder.categoryKeys);
+        this.variants = List.copyOf(builder.variants);
         this.status = builder.status;
     }
 
@@ -44,17 +40,19 @@ public final class Product {
 
     /** A builder pre-filled with this product, for building a changed copy. */
     public Builder toBuilder() {
-        // TODO(lab-4.3): a new Builder with key, name, slug and status set, and every category key and variant added.
-        throw new UnsupportedOperationException("TODO(lab-4.3)");
+        Builder builder = new Builder().key(key).name(name).slug(slug).status(status);
+        categoryKeys.forEach(builder::categoryKey);
+        variants.forEach(builder::variant);
+        return builder;
     }
 
     /** The same product in another status. Refuses a move the status does not allow. */
     public Product withStatus(ProductStatus next) {
         Objects.requireNonNull(next, "status");
-        // TODO(lab-6.2): refuse a move that status.canMoveTo(next) does not allow, with an IllegalStateException
-        //  reading "Product <key> cannot move from <status> to <next>".
-        // TODO(lab-4.3): return toBuilder().status(next).build().
-        throw new UnsupportedOperationException("TODO(lab-4.3)");
+        if (!status.canMoveTo(next)) {
+            throw new IllegalStateException("Product " + key + " cannot move from " + status + " to " + next);
+        }
+        return toBuilder().status(next).build();
     }
 
     public String key() {
@@ -87,8 +85,26 @@ public final class Product {
         return status;
     }
 
-    // TODO(lab-5.2): equals and hashCode. A product is an entity: two products are equal when their keys are.
-    // TODO(lab-5.3): toString, short and safe for logs: Product[key=cotton-kurta, status=DRAFT, variants=2].
+    @Override
+    public boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (!(other instanceof Product)) {
+            return false;
+        }
+        return key.equals(((Product) other).key);
+    }
+
+    @Override
+    public int hashCode() {
+        return key.hashCode();
+    }
+
+    @Override
+    public String toString() {
+        return "Product[key=" + key + ", status=" + status + ", variants=" + variants.size() + "]";
+    }
 
     /** Builds a {@link Product}, checking every rule once, in {@link #build()}. */
     public static final class Builder {
@@ -134,8 +150,21 @@ public final class Product {
         }
 
         public Product build() {
-            // TODO(lab-4.2): check every rule here, once: key, name and slug are not null, the key is not blank,
-            //  there is at least one variant, and no SKU appears twice (collect sku().value() into a HashSet).
+            Objects.requireNonNull(key, "key");
+            Objects.requireNonNull(name, "name");
+            Objects.requireNonNull(slug, "slug");
+            if (key.isBlank()) {
+                throw new IllegalArgumentException("A product key cannot be blank");
+            }
+            if (variants.isEmpty()) {
+                throw new IllegalArgumentException("Product " + key + " needs at least one variant");
+            }
+            Set<String> skus = new HashSet<>();
+            for (Variant variant : variants) {
+                if (!skus.add(variant.sku().value())) {
+                    throw new IllegalArgumentException("Product " + key + " has SKU " + variant.sku() + " twice");
+                }
+            }
             return new Product(this);
         }
     }

@@ -1,6 +1,5 @@
 package com.shopcentral.monolith.shared.domain;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
@@ -13,7 +12,6 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 import static org.assertj.core.api.Assertions.assertThatNullPointerException;
 
 /** Lab 2: money that cannot be wrong. */
-@Disabled("enable in Lab 2")
 class MoneyTest {
 
     @ParameterizedTest(name = "{0} {1} is stored as {2}")

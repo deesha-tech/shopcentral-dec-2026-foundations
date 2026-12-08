@@ -1,8 +1,11 @@
 package com.shopcentral.monolith;
 
 import com.shopcentral.monolith.catalog.api.ProjectRoutes;
+import com.shopcentral.monolith.catalog.api.StoreRoutes;
 import com.shopcentral.monolith.catalog.application.ProjectService;
+import com.shopcentral.monolith.catalog.application.StoreService;
 import com.shopcentral.monolith.catalog.infrastructure.HardCodedProjectSettings;
+import com.shopcentral.monolith.catalog.infrastructure.SeedStores;
 import com.shopcentral.monolith.shared.http.HttpApi;
 
 import java.io.IOException;
@@ -26,11 +29,16 @@ public final class ShopCentralApplication {
     /** Wires the application and starts the server. Tests call this with port 0. */
     public static HttpApi start(int port) throws IOException {
         ProjectService projectService = new ProjectService(HardCodedProjectSettings.shopCentral());
-        // TODO(lab-6.4): create a StoreService from SeedStores.all().
+        StoreService storeService = new StoreService(SeedStores.all());
+        // TODO(lab-1.6): create a ChannelService from SeedChannels.all(), and a StoreContextService from the
+        //  store service and the channel service.
+        // TODO(lab-2.6): create a PriceContextParameters from the store, channel and project services.
 
         HttpApi api = HttpApi.create(port);
         api.register(new ProjectRoutes(projectService));
-        // TODO(lab-6.4): register new StoreRoutes(storeService).
+        api.register(new StoreRoutes(storeService));
+        // TODO(lab-1.6): register new StoreContextRoutes(storeContextService).
+        // TODO(lab-2.6): register new PriceContextRoutes(priceContextParameters).
         api.start();
         return api;
     }

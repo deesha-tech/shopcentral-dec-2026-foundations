@@ -1,6 +1,7 @@
 package com.shopcentral.monolith.catalog.domain;
 
 import java.util.Map;
+import java.util.Objects;
 
 /**
  * One sellable version of a product: a size, a colour, a pack weight.
@@ -9,24 +10,14 @@ import java.util.Map;
  * @param attributes what tells this variant apart, such as {@code colour=indigo}, {@code size=M} or
  *                   {@code weight=5kg}
  */
-// TODO(lab-1.1): a variant is defined by its data. Rewrite this class as a record with the components
-//  (Sku sku, Map<String, String> attributes). Its compact constructor refuses a null sku and null attributes,
-//  and copies the attributes with Map.copyOf. Keep the static factory of(...).
-public final class Variant {
+public record Variant(Sku sku, Map<String, String> attributes) {
 
-    public Variant(Sku sku, Map<String, String> attributes) {
-        throw new UnsupportedOperationException("TODO(lab-1.1)");
+    public Variant {
+        Objects.requireNonNull(sku, "sku");
+        attributes = Map.copyOf(Objects.requireNonNull(attributes, "attributes"));
     }
 
     public static Variant of(String sku, Map<String, String> attributes) {
         return new Variant(Sku.of(sku), attributes);
-    }
-
-    public Sku sku() {
-        throw new UnsupportedOperationException("TODO(lab-1.1)");
-    }
-
-    public Map<String, String> attributes() {
-        throw new UnsupportedOperationException("TODO(lab-1.1)");
     }
 }

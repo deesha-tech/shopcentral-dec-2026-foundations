@@ -25,7 +25,8 @@ public final class StoreRoutes implements Routes {
             String key = request.pathParam("key");
             return storeService.findByKey(key)
                     .map(StoreViewMapper::toView)
-                    .orElseThrow(() -> HttpProblem.notFound("No store with key '" + key + "'"));
+                    .orElseThrow(() -> HttpProblem.notFound("store-not-found", "Store not found",
+                            "No store with key '" + key + "'."));
         });
     }
 }

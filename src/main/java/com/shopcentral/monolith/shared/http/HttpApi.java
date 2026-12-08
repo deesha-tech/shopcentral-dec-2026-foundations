@@ -23,6 +23,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicInteger;
+import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
 /**
@@ -41,6 +42,7 @@ public final class HttpApi implements AutoCloseable {
     private static final Set<String> ALLOWED_ORIGINS = Set.of("http://localhost:3000", "http://127.0.0.1:3000");
     private static final String JSON = "application/json";
     private static final String PROBLEM_JSON = "application/problem+json";
+    private static final Pattern VALID_REQUEST_ID = Pattern.compile("[A-Za-z0-9._-]{1,128}");
 
     private final HttpServer server;
     private final ExecutorService executor;
@@ -126,8 +128,7 @@ public final class HttpApi implements AutoCloseable {
     }
 
     private void dispatch(HttpExchange exchange) throws IOException {
-        String requestId = Optional.ofNullable(exchange.getRequestHeaders().getFirst("X-Request-Id"))
-                .orElseGet(() -> UUID.randomUUID().toString());
+        String requestId = requestIdOf(exchange.getRequestHeaders().getFirst("X-Request-Id"));
         exchange.getResponseHeaders().set("X-Request-Id", requestId);
         addCorsHeaders(exchange);
         String method = exchange.getRequestMethod();
@@ -156,17 +157,17 @@ public final class HttpApi implements AutoCloseable {
                 }
             }
             if (matchingPath.isEmpty()) {
-                throw HttpProblem.notFound("No route for " + method + " " + path);
+                throw HttpProblem.routeNotFound("No route for " + method + " " + path + ".");
             }
             String allowed = matchingPath.stream().map(r -> r.method).distinct().collect(Collectors.joining(", "));
             exchange.getResponseHeaders().set("Allow", allowed);
-            throw new HttpProblem(405, "Method Not Allowed", method + " is not supported on " + path);
+            throw HttpProblem.methodNotAllowed(method + " is not supported on " + path + ".");
         } catch (HttpProblem problem) {
-            writeProblem(exchange, problem.status(), problem.title(), problem.getMessage(), path);
+            writeProblem(exchange, problem, path, requestId);
         } catch (Exception e) {
             LOG.log(Level.ERROR, "Unhandled error on " + method + " " + path + " [" + requestId + "]", e);
-            writeProblem(exchange, 500, "Internal Server Error",
-                    "Something went wrong. Quote request id " + requestId + " when you report it.", path);
+            writeProblem(exchange, HttpProblem.internalError(
+                    "Something went wrong. Quote request id " + requestId + " when you report it."), path, requestId);
         } finally {
             exchange.close();
         }
@@ -187,10 +188,11 @@ public final class HttpApi implements AutoCloseable {
         write(exchange, status, JSON, Json.write(body));
     }
 
-    private static void writeProblem(HttpExchange exchange, int status, String title, String detail, String path) {
+    private static void writeProblem(HttpExchange exchange, HttpProblem problem, String path, String requestId) {
         try {
-            byte[] json = Json.write(new HttpProblem.Body("about:blank", title, status, detail, path));
-            write(exchange, status, PROBLEM_JSON, json);
+            byte[] json = Json.write(new HttpProblem.Body(problem.type(), problem.title(), problem.status(),
+                    problem.getMessage(), path, problem.code(), requestId));
+            write(exchange, problem.status(), PROBLEM_JSON, json);
         } catch (IOException e) {
             LOG.log(Level.WARNING, "Could not write the error response for " + path, e);
         }
@@ -210,9 +212,19 @@ public final class HttpApi implements AutoCloseable {
             exchange.getResponseHeaders().set("Access-Control-Allow-Origin", origin);
             exchange.getResponseHeaders().set("Access-Control-Allow-Credentials", "true");
             exchange.getResponseHeaders().set("Access-Control-Allow-Methods", "GET, POST, PUT, PATCH, DELETE, OPTIONS");
-            exchange.getResponseHeaders().set("Access-Control-Allow-Headers", "Content-Type, X-Request-Id");
+            exchange.getResponseHeaders().set("Access-Control-Allow-Headers",
+                    "Content-Type, X-Request-Id, X-XSRF-TOKEN, Idempotency-Key, If-Match");
+            exchange.getResponseHeaders().set("Access-Control-Expose-Headers", "X-Request-Id, ETag, Location");
             exchange.getResponseHeaders().set("Vary", "Origin");
         }
+    }
+
+    /** The caller's request id when it is 1 to 128 characters of {@code [A-Za-z0-9._-]}, otherwise a new UUID. */
+    private static String requestIdOf(String sent) {
+        if (sent != null && VALID_REQUEST_ID.matcher(sent).matches()) {
+            return sent;
+        }
+        return UUID.randomUUID().toString();
     }
 
     private static Map<String, List<String>> parseQuery(String rawQuery) {

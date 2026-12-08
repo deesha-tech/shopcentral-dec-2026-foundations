@@ -1,6 +1,5 @@
 package com.shopcentral.monolith.catalog.domain;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
@@ -10,7 +9,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalStateException;
 
 /** Lab 6: an enum that knows its own rules. */
-@Disabled("enable in Lab 6")
 class ProductStatusTest {
 
     @Test
