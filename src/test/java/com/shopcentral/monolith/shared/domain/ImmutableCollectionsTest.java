@@ -3,7 +3,6 @@ package com.shopcentral.monolith.shared.domain;
 import com.shopcentral.monolith.catalog.domain.CategoryTree;
 import com.shopcentral.monolith.catalog.domain.ProductIndex;
 import com.shopcentral.monolith.catalog.infrastructure.CatalogSeed;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.ArrayList;
@@ -15,7 +14,6 @@ import static org.assertj.core.api.Assertions.assertThatNullPointerException;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** Lab 6: immutable collections. {@code List.of} and {@code copyOf} are copies; {@code unmodifiableList} is a view. */
-@Disabled("enable in Lab 6")
 class ImmutableCollectionsTest {
 
     @Test

@@ -5,7 +5,6 @@ import com.shopcentral.monolith.catalog.domain.Variant;
 import com.shopcentral.monolith.pricing.application.ProductPrice;
 import com.shopcentral.monolith.shared.domain.LocalizedString;
 import com.shopcentral.monolith.shared.domain.Money;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
@@ -21,7 +20,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 /** Lab 5: Comparable for the natural order, Comparator.comparing().thenComparing() for every other one. */
-@Disabled("enable in Lab 5")
 class ProductSortTest {
 
     private static final ListedProduct TAWA = listed("cast-iron-tawa", "Cast-Iron Tawa", "2026-07-20", "1299");

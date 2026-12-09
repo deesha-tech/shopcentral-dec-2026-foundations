@@ -1,5 +1,5 @@
 # CJ-03 · the catalogue in memory. Run the server first:  ./mvnw -q compile exec:java
-# Prices are base prices in the store's currency (or priceCurrency); CJ-04 selects the shopper's price.
+# Prices are selected for the price context (CJ-04): see products.http.
 
 @host = http://localhost:8080
 @inWeb = locale=en-IN&priceCurrency=INR&priceCountry=IN&priceChannel=in-web
@@ -22,7 +22,7 @@ GET {{host}}/api/products?locale=de-DE&sort=name.de-DE&size=5
 ### A category filter covers the subtree: fashion includes men, men-ethnic-wear, women and footwear.
 GET {{host}}/api/products?category=fashion&size=100
 
-### One product by key: the PDP headline with its base price.
+### One product by key: the PDP headline with its selected price.
 GET {{host}}/api/products/wireless-earbuds?{{inWeb}}
 
 ### The same product in the German store: German text, a EUR price.

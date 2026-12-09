@@ -2,6 +2,7 @@ package com.shopcentral.monolith.catalog.api;
 
 import com.shopcentral.monolith.catalog.application.ProductQuery;
 import com.shopcentral.monolith.catalog.application.ProductSort;
+import com.shopcentral.monolith.pricing.domain.PriceContext;
 import com.shopcentral.monolith.shared.http.HttpProblem;
 import com.shopcentral.monolith.shared.http.Request;
 
@@ -17,7 +18,7 @@ final class CatalogQueryParameters {
     private CatalogQueryParameters() {
     }
 
-    static ProductQuery query(Request request, CatalogRead read, Set<String> categoryKeys) {
+    static ProductQuery query(Request request, PriceContext context, String locale, Set<String> categoryKeys) {
         int page = intParam(request, "page", 0);
         int size = intParam(request, "size", ProductQuery.DEFAULT_SIZE);
         if (page < 0) {
@@ -26,8 +27,7 @@ final class CatalogQueryParameters {
         if (size < 1 || size > ProductQuery.MAX_SIZE) {
             throw invalid("Invalid paging", "size is 1 to " + ProductQuery.MAX_SIZE + ", not " + size + ".");
         }
-        return new ProductQuery(read.storeKey(), categoryKeys, sort(request), page, size, read.currency(),
-                read.locale());
+        return new ProductQuery(context.storeKey(), categoryKeys, sort(request), page, size, context, locale);
     }
 
     private static ProductSort sort(Request request) {

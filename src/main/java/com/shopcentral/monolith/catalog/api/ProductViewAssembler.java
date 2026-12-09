@@ -3,11 +3,10 @@ package com.shopcentral.monolith.catalog.api;
 import com.shopcentral.monolith.catalog.domain.Product;
 import com.shopcentral.monolith.pricing.application.ProductPrice;
 import com.shopcentral.monolith.pricing.application.ProductPriceService;
+import com.shopcentral.monolith.pricing.domain.PriceContext;
 import com.shopcentral.monolith.shared.api.MoneyView;
 
-import java.util.Currency;
-
-/** Builds a {@link ProductView}: the product resolved in a locale, priced in a currency. */
+/** Builds a {@link ProductView}: the product resolved in a locale, priced in a price context. */
 final class ProductViewAssembler {
 
     private final ProductPriceService priceService;
@@ -16,21 +15,22 @@ final class ProductViewAssembler {
         this.priceService = priceService;
     }
 
-    /** The view with the product's card price: a bundle's roll-up, else the master variant's base price. */
-    ProductView toView(Product product, Currency currency, String locale) {
-        return toView(product, priceService.cardPrice(product, currency), locale);
+    /** The view with the product's card price: a bundle's roll-up, else the master variant's price. */
+    ProductView toView(Product product, PriceContext context, String locale) {
+        return toView(product, priceService.cardPrice(product, context), context, locale);
     }
 
-    /** The view with a card price computed earlier, such as by a listing. Recurring prices arrive in CJ-04. */
-    ProductView toView(Product product, ProductPrice cardPrice, String locale) {
+    /** The view with a card price computed earlier, such as by a listing. */
+    ProductView toView(Product product, ProductPrice cardPrice, PriceContext context, String locale) {
+        ProductPrice recurring = priceService.recurringPrice(product, context);
         return new ProductView(
                 product.key(),
                 product.name().resolve(locale),
                 product.slug().resolve(locale),
                 MoneyView.of(cardPrice.price()),
                 MoneyView.of(cardPrice.originalPrice()),
-                null,
-                null,
+                MoneyView.of(recurring.price()),
+                MoneyView.of(recurring.originalPrice()),
                 product.masterVariant().firstImage(),
                 product.description() == null ? null : product.description().resolve(locale),
                 product.masterVariant().sku().value(),

@@ -2,7 +2,6 @@ package com.shopcentral.monolith.catalog.domain;
 
 import com.shopcentral.monolith.catalog.infrastructure.CatalogSeed;
 import com.shopcentral.monolith.shared.domain.LocalizedString;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
@@ -11,7 +10,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /** Lab 4: the category tree on a TreeMap, and subtree queries as ranges of a NavigableMap. */
-@Disabled("enable in Lab 4")
 class CategoryTreeTest {
 
     private static final CategoryTree TREE = CategoryTree.of(CatalogSeed.categories());

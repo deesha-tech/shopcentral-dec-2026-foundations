@@ -1,6 +1,5 @@
 package com.shopcentral.monolith.catalog.domain;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.HashMap;
@@ -15,7 +14,6 @@ import static org.assertj.core.api.Assertions.assertThat;
  * Lab 2: inside {@code HashMap}. A key's {@code hashCode} picks the bucket and {@code equals} searches it, so a
  * poor hash costs speed and a key that changes after insertion is lost.
  */
-@Disabled("enable in Lab 2")
 class HashMapInternalsTest {
 
     /** A SKU-like key whose value can change: the bug. */
@@ -60,10 +58,16 @@ class HashMapInternalsTest {
 
     @Test
     void aKeyThatChangesAfterInsertionIsLost() {
-        // TODO(lab-2.3): reproduce the bug. Put a MutableSku("KURTA-COT-IND-M") into a HashMap with the stock 12,
-        //  change its value to "KURTA-COT-IND-L", then assert four things: get with the same object is null, get
-        //  with a fresh MutableSku("KURTA-COT-IND-M") is null, the map still has one entry, and containsKey is false.
-        org.assertj.core.api.Assertions.fail("TODO(lab-2.3)");
+        Map<MutableSku, Integer> stock = new HashMap<>();
+        MutableSku sku = new MutableSku("KURTA-COT-IND-M");
+        stock.put(sku, 12);
+
+        sku.value = "KURTA-COT-IND-L"; // the hash changes, the entry stays in the old bucket
+
+        assertThat(stock.get(sku)).isNull();
+        assertThat(stock.get(new MutableSku("KURTA-COT-IND-M"))).isNull();
+        assertThat(stock).hasSize(1);
+        assertThat(stock.containsKey(sku)).isFalse();
     }
 
     @Test

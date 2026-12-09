@@ -151,12 +151,13 @@ public final class Product implements Comparable<Product> {
         return null;
     }
 
-    /** The natural order of products. */
+    /**
+     * The natural order of products: by key. Consistent with {@link #equals}, which also compares keys, so a
+     * {@code TreeSet<Product>} and a {@code HashSet<Product>} agree on what a duplicate is.
+     */
     @Override
     public int compareTo(Product other) {
-        // TODO(lab-5.1): by key, the same field equals compares, so that a TreeSet<Product> and a HashSet<Product>
-        //  agree on what a duplicate is. Say so in the Javadoc.
-        throw new UnsupportedOperationException("TODO(lab-5.1)");
+        return key.compareTo(other.key);
     }
 
     @Override

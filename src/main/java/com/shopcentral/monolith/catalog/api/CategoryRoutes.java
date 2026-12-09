@@ -1,10 +1,11 @@
 package com.shopcentral.monolith.catalog.api;
 
 import com.shopcentral.monolith.catalog.application.CategoryService;
-import com.shopcentral.monolith.catalog.application.ProjectService;
 import com.shopcentral.monolith.catalog.application.StoreService;
 import com.shopcentral.monolith.catalog.domain.Category;
 import com.shopcentral.monolith.catalog.domain.CategoryTree;
+import com.shopcentral.monolith.pricing.api.PriceContextParameters;
+import com.shopcentral.monolith.pricing.domain.PriceContext;
 import com.shopcentral.monolith.shared.http.HttpApi;
 import com.shopcentral.monolith.shared.http.HttpProblem;
 import com.shopcentral.monolith.shared.http.Request;
@@ -18,13 +19,16 @@ import java.util.Set;
 public final class CategoryRoutes implements Routes {
 
     private final CategoryService categoryService;
-    private final CatalogReadParameters readParameters;
+    private final PriceContextParameters priceContext;
+    private final CatalogLocale catalogLocale;
     private final ProductRoutes productRoutes;
 
-    public CategoryRoutes(CategoryService categoryService, StoreService storeService, ProjectService projectService,
+    public CategoryRoutes(CategoryService categoryService, PriceContextParameters priceContext,
+                          StoreService storeService,
                           ProductRoutes productRoutes) {
         this.categoryService = categoryService;
-        this.readParameters = new CatalogReadParameters(storeService, projectService);
+        this.priceContext = priceContext;
+        this.catalogLocale = new CatalogLocale(storeService);
         this.productRoutes = productRoutes;
     }
 
@@ -35,7 +39,8 @@ public final class CategoryRoutes implements Routes {
     }
 
     private List<CategoryView> tree(Request request) {
-        String locale = readParameters.read(request).locale();
+        PriceContext context = priceContext.forCatalogRead(request);
+        String locale = catalogLocale.of(request, context);
         CategoryTree tree = categoryService.tree();
         List<CategoryView> roots = new ArrayList<>();
         for (Category root : tree.roots()) {
@@ -45,11 +50,11 @@ public final class CategoryRoutes implements Routes {
     }
 
     private ProductPageView products(Request request) {
-        CatalogRead read = readParameters.read(request);
+        PriceContext context = priceContext.forCatalogRead(request);
         String key = request.pathParam("key");
         Set<String> subtree = categoryService.subtreeOf(key).orElseThrow(() ->
                 HttpProblem.notFound("No category with key '" + key + "'."));
-        return productRoutes.page(request, read, subtree);
+        return productRoutes.page(request, context, subtree);
     }
 
     private static CategoryView toView(CategoryTree tree, Category category, String locale) {

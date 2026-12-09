@@ -3,11 +3,15 @@ package com.shopcentral.monolith.catalog.application;
 import com.shopcentral.monolith.catalog.domain.Product;
 import com.shopcentral.monolith.catalog.domain.ProductIndex;
 import com.shopcentral.monolith.pricing.application.ProductPriceService;
+import com.shopcentral.monolith.shared.domain.Money;
 
+import java.text.Collator;
+import java.time.Instant;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Locale;
 import java.util.Set;
 
 /**
@@ -36,7 +40,7 @@ public final class ProductListingService {
         }
         List<ListedProduct> listed = new ArrayList<>(inScope.size());
         for (Product product : inScope) {
-            listed.add(new ListedProduct(product, priceService.cardPrice(product, query.currency())));
+            listed.add(new ListedProduct(product, priceService.cardPrice(product, query.priceContext())));
         }
         listed.sort(comparatorFor(query.sort(), query.locale()));
         return pageOf(listed, query);
@@ -44,17 +48,30 @@ public final class ProductListingService {
 
     /** The order of a listing: the sort field, then the key ascending for ties. */
     static Comparator<ListedProduct> comparatorFor(ProductSort sort, String locale) {
-        // TODO(lab-5.2): a byKey comparator from the product's natural order. PRICE: compare cardAmount(), with
-        //  products that have no price last in both directions; then thenComparing(byKey).
-        // TODO(lab-5.3): NAME: the product's name resolved in the locale, compared by a Collator for that locale at
-        //  SECONDARY strength (case does not matter, accents do); then byKey.
-        // TODO(lab-5.4): CREATED_AT (and default): createdAt, unknown dates last; RELEVANCE sorts like NEWEST_FIRST.
-        // Until then every product compares equal, and List.sort, which is stable, keeps the seed order.
-        return (a, b) -> 0;
+        Comparator<ListedProduct> byKey = Comparator.comparing(ListedProduct::product);
+        switch (sort.field()) {
+            case PRICE:
+                return Comparator.comparing(ListedProduct::cardAmount,
+                        Comparator.nullsLast(direction(Comparator.<Money>naturalOrder(), sort))).thenComparing(byKey);
+            case NAME:
+                Collator collator = Collator.getInstance(Locale.forLanguageTag(locale));
+                collator.setStrength(Collator.SECONDARY);
+                Comparator<String> byName = direction(collator::compare, sort);
+                return Comparator.comparing((ListedProduct listed) -> listed.product().name().resolve(locale), byName)
+                        .thenComparing(byKey);
+            case RELEVANCE:
+                return comparatorFor(ProductSort.NEWEST_FIRST, locale);
+            case CREATED_AT:
+            default:
+                return Comparator.comparing((ListedProduct listed) -> listed.product().createdAt(),
+                        Comparator.nullsLast(direction(Comparator.<Instant>naturalOrder(), sort)))
+                        .thenComparing(byKey);
+        }
     }
 
-    // TODO(lab-5.2): private static <T> Comparator<T> direction(Comparator<T> ascending, ProductSort sort), which
-    //  returns ascending.reversed() when the sort is descending.
+    private static <T> Comparator<T> direction(Comparator<T> ascending, ProductSort sort) {
+        return sort.descending() ? ascending.reversed() : ascending;
+    }
 
     /**
      * The page the query asks for, cut out of the sorted list. {@code subList} is a view of {@code sorted}; the

@@ -1,0 +1,457 @@
+{
+  "productDiscounts": [
+    {
+      "key": "women-15",
+      "name": {
+        "en": "15% off women's fashion",
+        "hi-IN": "महिलाओं के फ़ैशन पर 15% की छूट",
+        "de-DE": "15 % auf Damenmode"
+      },
+      "isActive": true,
+      "sortOrder": "0.50",
+      "value": {
+        "type": "relative",
+        "permyriad": 1500
+      },
+      "target": {
+        "categoryKeys": [
+          "women"
+        ],
+        "productKeys": null,
+        "skus": null
+      },
+      "validFrom": null,
+      "validUntil": null
+    },
+    {
+      "key": "speaker-festive",
+      "name": {
+        "en": "Festive offer on the Boom speaker",
+        "hi-IN": "बूम स्पीकर पर त्योहारी ऑफ़र",
+        "de-DE": "Festangebot für den Boom-Lautsprecher"
+      },
+      "isActive": true,
+      "sortOrder": "0.60",
+      "value": {
+        "type": "absolute",
+        "money": [
+          {
+            "currencyCode": "INR",
+            "centAmount": 50000
+          },
+          {
+            "currencyCode": "GBP",
+            "centAmount": 600
+          },
+          {
+            "currencyCode": "EUR",
+            "centAmount": 700
+          }
+        ]
+      },
+      "target": {
+        "categoryKeys": null,
+        "productKeys": [
+          "bluetooth-speaker"
+        ],
+        "skus": null
+      },
+      "validFrom": "2026-10-19T18:30:00Z",
+      "validUntil": "2026-11-20T18:30:00Z"
+    },
+    {
+      "key": "hardcover-20",
+      "name": {
+        "en": "20% off the hardcover",
+        "hi-IN": "हार्डकवर पर 20% की छूट",
+        "de-DE": "20 % auf die gebundene Ausgabe"
+      },
+      "isActive": true,
+      "sortOrder": "0.40",
+      "value": {
+        "type": "relative",
+        "permyriad": 2000
+      },
+      "target": {
+        "categoryKeys": null,
+        "productKeys": null,
+        "skus": [
+          "BOOK-MONSOON-HC"
+        ]
+      },
+      "validFrom": null,
+      "validUntil": null
+    },
+    {
+      "key": "electronics-5",
+      "name": {
+        "en": "5% off electronics (switched off)"
+      },
+      "isActive": false,
+      "sortOrder": "0.70",
+      "value": {
+        "type": "relative",
+        "permyriad": 500
+      },
+      "target": {
+        "categoryKeys": [
+          "electronics"
+        ],
+        "productKeys": null,
+        "skus": null
+      },
+      "validFrom": null,
+      "validUntil": null
+    }
+  ],
+  "cartDiscounts": [
+    {
+      "key": "bundle-saving",
+      "name": {
+        "en": "Bundle saving",
+        "hi-IN": "कॉम्बो बचत",
+        "de-DE": "Set-Ersparnis"
+      },
+      "isActive": true,
+      "requiresDiscountCode": false,
+      "sortOrder": "0.90",
+      "stackingMode": "Stacking",
+      "requiresSignedIn": false,
+      "minSubtotal": null,
+      "validFrom": null,
+      "validUntil": null,
+      "target": {
+        "type": "bundleChildren"
+      },
+      "value": {
+        "type": "bundleSavings"
+      }
+    },
+    {
+      "key": "socks-b2g1",
+      "name": {
+        "en": "Socks: buy 2 packs, get 1 free",
+        "hi-IN": "मोज़े: 2 पैक ख़रीदें, 1 मुफ़्त पाएँ",
+        "de-DE": "Socken: 2 Packs kaufen, 1 gratis"
+      },
+      "isActive": true,
+      "requiresDiscountCode": false,
+      "sortOrder": "0.80",
+      "stackingMode": "Stacking",
+      "requiresSignedIn": false,
+      "minSubtotal": null,
+      "validFrom": null,
+      "validUntil": null,
+      "target": {
+        "type": "lineItems",
+        "productKeys": [
+          "cotton-socks-3pack"
+        ],
+        "categoryKeys": null
+      },
+      "value": {
+        "type": "buyXGetY",
+        "buy": 2,
+        "get": 1,
+        "getPermyriad": 10000
+      }
+    },
+    {
+      "key": "diwali25",
+      "name": {
+        "en": "Diwali: 25% off home décor",
+        "hi-IN": "दिवाली: घर की सजावट पर 25% की छूट",
+        "de-DE": "Diwali: 25 % auf Wohndeko"
+      },
+      "isActive": true,
+      "requiresDiscountCode": true,
+      "sortOrder": "0.60",
+      "stackingMode": "Stacking",
+      "requiresSignedIn": false,
+      "minSubtotal": null,
+      "validFrom": "2026-10-24T18:30:00Z",
+      "validUntil": "2026-11-12T18:30:00Z",
+      "target": {
+        "type": "lineItems",
+        "productKeys": null,
+        "categoryKeys": [
+          "home-decor"
+        ]
+      },
+      "value": {
+        "type": "relative",
+        "permyriad": 2500
+      }
+    },
+    {
+      "key": "save10",
+      "name": {
+        "en": "SAVE10: 10% off baskets over ₹2,000",
+        "hi-IN": "SAVE10: ₹2,000 से ऊपर की ख़रीद पर 10% की छूट",
+        "de-DE": "SAVE10: 10 % ab 60 € Warenwert"
+      },
+      "isActive": true,
+      "requiresDiscountCode": true,
+      "sortOrder": "0.55",
+      "stackingMode": "Stacking",
+      "requiresSignedIn": false,
+      "minSubtotal": [
+        {
+          "currencyCode": "INR",
+          "centAmount": 200000
+        },
+        {
+          "currencyCode": "GBP",
+          "centAmount": 5000
+        },
+        {
+          "currencyCode": "EUR",
+          "centAmount": 6000
+        }
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "target": {
+        "type": "lineItems",
+        "productKeys": null,
+        "categoryKeys": null
+      },
+      "value": {
+        "type": "relative",
+        "permyriad": 1000
+      }
+    },
+    {
+      "key": "welcome200",
+      "name": {
+        "en": "WELCOME200: ₹200 off for members",
+        "hi-IN": "WELCOME200: सदस्यों के लिए ₹200 की छूट",
+        "de-DE": "WELCOME200: 3 € Rabatt für Mitglieder"
+      },
+      "isActive": true,
+      "requiresDiscountCode": true,
+      "sortOrder": "0.50",
+      "stackingMode": "Stacking",
+      "requiresSignedIn": true,
+      "minSubtotal": [
+        {
+          "currencyCode": "INR",
+          "centAmount": 149900
+        },
+        {
+          "currencyCode": "GBP",
+          "centAmount": 3000
+        },
+        {
+          "currencyCode": "EUR",
+          "centAmount": 3500
+        }
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "target": {
+        "type": "totalPrice"
+      },
+      "value": {
+        "type": "absolute",
+        "money": [
+          {
+            "currencyCode": "INR",
+            "centAmount": 20000
+          },
+          {
+            "currencyCode": "GBP",
+            "centAmount": 300
+          },
+          {
+            "currencyCode": "EUR",
+            "centAmount": 300
+          }
+        ]
+      }
+    },
+    {
+      "key": "freeship",
+      "name": {
+        "en": "FREESHIP: free delivery",
+        "hi-IN": "FREESHIP: मुफ़्त डिलीवरी",
+        "de-DE": "FREESHIP: Gratisversand"
+      },
+      "isActive": true,
+      "requiresDiscountCode": true,
+      "sortOrder": "0.40",
+      "stackingMode": "Stacking",
+      "requiresSignedIn": false,
+      "minSubtotal": null,
+      "validFrom": null,
+      "validUntil": null,
+      "target": {
+        "type": "shipping"
+      },
+      "value": {
+        "type": "relative",
+        "permyriad": 10000
+      }
+    },
+    {
+      "key": "big-basket-5",
+      "name": {
+        "en": "5% off baskets over ₹10,000",
+        "hi-IN": "₹10,000 से ऊपर की ख़रीद पर 5% की छूट",
+        "de-DE": "5 % ab 150 € Warenwert"
+      },
+      "isActive": true,
+      "requiresDiscountCode": false,
+      "sortOrder": "0.30",
+      "stackingMode": "Stacking",
+      "requiresSignedIn": false,
+      "minSubtotal": [
+        {
+          "currencyCode": "INR",
+          "centAmount": 1000000
+        },
+        {
+          "currencyCode": "GBP",
+          "centAmount": 15000
+        },
+        {
+          "currencyCode": "EUR",
+          "centAmount": 15000
+        }
+      ],
+      "validFrom": null,
+      "validUntil": null,
+      "target": {
+        "type": "lineItems",
+        "productKeys": null,
+        "categoryKeys": null
+      },
+      "value": {
+        "type": "relative",
+        "permyriad": 500
+      }
+    },
+    {
+      "key": "monsoon15",
+      "name": {
+        "en": "Monsoon sale: 15% off",
+        "hi-IN": "मॉनसून सेल: 15% की छूट",
+        "de-DE": "Monsun-Sale: 15 %"
+      },
+      "isActive": true,
+      "requiresDiscountCode": true,
+      "sortOrder": "0.45",
+      "stackingMode": "Stacking",
+      "requiresSignedIn": false,
+      "minSubtotal": null,
+      "validFrom": "2026-06-30T18:30:00Z",
+      "validUntil": "2026-08-31T18:30:00Z",
+      "target": {
+        "type": "lineItems",
+        "productKeys": null,
+        "categoryKeys": null
+      },
+      "value": {
+        "type": "relative",
+        "permyriad": 1500
+      }
+    },
+    {
+      "key": "staff50",
+      "name": {
+        "en": "Staff: 50% off (switched off)"
+      },
+      "isActive": false,
+      "requiresDiscountCode": true,
+      "sortOrder": "0.95",
+      "stackingMode": "StopAfterThisDiscount",
+      "requiresSignedIn": true,
+      "minSubtotal": null,
+      "validFrom": null,
+      "validUntil": null,
+      "target": {
+        "type": "lineItems",
+        "productKeys": null,
+        "categoryKeys": null
+      },
+      "value": {
+        "type": "relative",
+        "permyriad": 5000
+      }
+    }
+  ],
+  "discountCodes": [
+    {
+      "code": "SAVE10",
+      "cartDiscountKeys": [
+        "save10"
+      ],
+      "isActive": true,
+      "validFrom": null,
+      "validUntil": null,
+      "description": {
+        "en": "10% off baskets over ₹2,000, £50 or €60."
+      }
+    },
+    {
+      "code": "WELCOME200",
+      "cartDiscountKeys": [
+        "welcome200"
+      ],
+      "isActive": true,
+      "validFrom": null,
+      "validUntil": null,
+      "description": {
+        "en": "₹200, £3 or €3 off for signed-in customers."
+      }
+    },
+    {
+      "code": "FREESHIP",
+      "cartDiscountKeys": [
+        "freeship"
+      ],
+      "isActive": true,
+      "validFrom": null,
+      "validUntil": null,
+      "description": {
+        "en": "Free delivery on any method."
+      }
+    },
+    {
+      "code": "DIWALI25",
+      "cartDiscountKeys": [
+        "diwali25"
+      ],
+      "isActive": true,
+      "validFrom": "2026-10-24T18:30:00Z",
+      "validUntil": "2026-11-12T18:30:00Z",
+      "description": {
+        "en": "25% off home décor until 12 November 2026."
+      }
+    },
+    {
+      "code": "MONSOON15",
+      "cartDiscountKeys": [
+        "monsoon15"
+      ],
+      "isActive": true,
+      "validFrom": "2026-06-30T18:30:00Z",
+      "validUntil": "2026-08-31T18:30:00Z",
+      "description": {
+        "en": "Expired on 31 August 2026."
+      }
+    },
+    {
+      "code": "STAFF50",
+      "cartDiscountKeys": [
+        "staff50"
+      ],
+      "isActive": false,
+      "validFrom": null,
+      "validUntil": null,
+      "description": {
+        "en": "Switched off."
+      }
+    }
+  ]
+}

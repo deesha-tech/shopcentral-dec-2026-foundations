@@ -1,34 +1,47 @@
 package com.shopcentral.monolith.catalog.domain;
 
+import java.util.ArrayList;
 import java.util.Collection;
+import java.util.Collections;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.NavigableMap;
 import java.util.Set;
+import java.util.TreeMap;
 
 /**
  * The category tree, built once from the flat list of categories. Two maps, each chosen for an access pattern:
  * <ul>
- *   <li>a {@code HashMap} from key to category, for "find this category": O(1). Pre-built, with
- *       {@link #withAncestors}, which pricing uses from CJ-04;</li>
- *   <li>TODO(lab-4.1): a {@code TreeMap} from <i>path</i> to category, for "this category and everything under
- *       it". The path is the order hints from the root down, {@code "0.10/0.11/0.111"} for Men's Ethnic Wear.</li>
+ *   <li>a {@code HashMap} from key to category, for "find this category": O(1);</li>
+ *   <li>a {@code TreeMap} from <i>path</i> to category, for "this category and everything under it". The path is
+ *       the order hints from the root down, {@code "0.10/0.11/0.111"} for Men's Ethnic Wear. A sorted map keeps
+ *       a subtree together as one contiguous range of keys, so {@link NavigableMap#subMap} returns it in
+ *       O(log n + size of the subtree), already in display order (parents before children, siblings by
+ *       order hint).</li>
  * </ul>
  */
 public final class CategoryTree {
 
-    // TODO(lab-4.1): a char constant END = Character.MAX_VALUE, which sorts after every character a path uses.
+    /** Sorts after every character an order-hint path uses, so {@code path + "/" + END} closes a subtree range. */
+    private static final char END = Character.MAX_VALUE;
 
     private final Map<String, Category> byKey;
-
-    // TODO(lab-4.1): two more fields: pathByKey, a HashMap from key to path, and byPath, a NavigableMap from path
-    //  to category, created as a TreeMap.
+    private final Map<String, String> pathByKey;
+    private final NavigableMap<String, Category> byPath = new TreeMap<>();
 
     private CategoryTree(Map<String, Category> byKey) {
         this.byKey = byKey;
-        // TODO(lab-4.2): for every category, compute its path with pathOf and put it in both maps. Two categories
-        //  with the same path are siblings sharing an order hint: refuse them with an IllegalArgumentException.
+        this.pathByKey = new HashMap<>();
+        for (Category category : byKey.values()) {
+            String path = pathOf(category, new HashSet<>());
+            if (byPath.put(path, category) != null) {
+                throw new IllegalArgumentException("Two sibling categories share the order hint of " + category.key());
+            }
+            pathByKey.put(category.key(), path);
+        }
     }
 
     /** The tree of {@code categories}. Refuses an unknown parent, a cycle and duplicate keys. */
@@ -57,29 +70,38 @@ public final class CategoryTree {
 
     /** The roots, ordered by order hint. */
     public List<Category> roots() {
-        // TODO(lab-4.4): walk byPath.values() in key order and keep the roots.
-        // TODO(lab-6.2): return a read-only view of the list you built.
-        throw new UnsupportedOperationException("TODO(lab-4.4)");
+        List<Category> roots = new ArrayList<>();
+        for (Category category : byPath.values()) {
+            if (category.isRoot()) {
+                roots.add(category);
+            }
+        }
+        return Collections.unmodifiableList(roots);
     }
 
     /** The direct children of {@code key}, ordered by order hint; empty for a leaf. */
     public List<Category> children(String key) {
-        // TODO(lab-4.4): walk the subtree range of key and keep the categories whose parent is key.
-        // TODO(lab-6.2): return a read-only view of the list you built.
-        throw new UnsupportedOperationException("TODO(lab-4.4)");
+        List<Category> children = new ArrayList<>();
+        for (Category category : subtreeRange(key).values()) {
+            if (key.equals(category.parentKey())) {
+                children.add(category);
+            }
+        }
+        return Collections.unmodifiableList(children);
     }
 
     /** {@code key} and every category below it, parents before children. */
     public List<Category> subtree(String key) {
-        // TODO(lab-4.3): the values of the subtree range, in a new list.
-        // TODO(lab-6.3): the range's values() is a live view of the TreeMap: return an immutable copy instead.
-        throw new UnsupportedOperationException("TODO(lab-4.3)");
+        return List.copyOf(subtreeRange(key).values());
     }
 
     /** The keys of {@link #subtree}, as a set for fast "is this category in the subtree?" checks. */
     public Set<String> subtreeKeys(String key) {
-        // TODO(lab-4.3): the keys of the subtree range, in a LinkedHashSet so the display order is kept.
-        throw new UnsupportedOperationException("TODO(lab-4.3)");
+        Set<String> keys = new LinkedHashSet<>();
+        for (Category category : subtreeRange(key).values()) {
+            keys.add(category.key());
+        }
+        return keys;
     }
 
     /** {@code keys} plus all their ancestors: what a category-targeted discount matches against. */
@@ -95,12 +117,30 @@ public final class CategoryTree {
         return result;
     }
 
-    // TODO(lab-4.3): private NavigableMap<String, Category> subtreeRange(String key): look up the path of key
-    //  (refuse an unknown key with an IllegalArgumentException), then byPath.subMap(path, true, path + "/" + END,
-    //  true).
+    private NavigableMap<String, Category> subtreeRange(String key) {
+        String path = pathByKey.get(key);
+        if (path == null) {
+            throw new IllegalArgumentException("No category " + key + " in the tree");
+        }
+        return byPath.subMap(path, true, path + "/" + END, true);
+    }
 
-    // TODO(lab-4.2): private String pathOf(Category category, Set<String> visiting): a root's path is its order
-    //  hint; any other category's path is its parent's path + "/" + its order hint. Reuse a path already in
-    //  pathByKey; refuse an unknown parent ("Category men has unknown parent fashion") and a category met twice on
-    //  the way up ("Category a is its own ancestor").
+    private String pathOf(Category category, Set<String> visiting) {
+        String known = pathByKey.get(category.key());
+        if (known != null) {
+            return known;
+        }
+        if (!visiting.add(category.key())) {
+            throw new IllegalArgumentException("Category " + category.key() + " is its own ancestor");
+        }
+        if (category.isRoot()) {
+            return category.orderHint();
+        }
+        Category parent = byKey.get(category.parentKey());
+        if (parent == null) {
+            throw new IllegalArgumentException("Category " + category.key() + " has unknown parent "
+                    + category.parentKey());
+        }
+        return pathOf(parent, visiting) + "/" + category.orderHint();
+    }
 }

@@ -4,7 +4,6 @@ import com.shopcentral.monolith.ShopCentralApplication;
 import com.shopcentral.monolith.shared.http.HttpApi;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
@@ -24,7 +23,6 @@ import static org.assertj.core.api.Assertions.assertThat;
  * The CJ-03 routes over HTTP: the paged and sorted catalogue, categories, by-slug, variants and bundles
  * (contract §3.6 to §3.12), priced at base prices.
  */
-@Disabled("enable in Lab 6")
 class CatalogApiTest {
 
     private static final HttpClient CLIENT = HttpClient.newHttpClient();

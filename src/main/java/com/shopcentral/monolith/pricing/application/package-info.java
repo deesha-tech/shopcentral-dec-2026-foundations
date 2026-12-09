@@ -1,6 +1,6 @@
 /**
- * <b>application</b>: what pricing does. Today the base price of a product, a
- * variant and a bundle; from CJ-04 the price selected for a shopper.
+ * <b>application</b>: what pricing does. The price a shopper sees for a product, a variant and a bundle:
+ * selected for the price context, with at most one product discount.
  *
  * <p>May depend on {@code domain}, its own and other modules'. Must not depend on {@code api} or
  * {@code infrastructure}.

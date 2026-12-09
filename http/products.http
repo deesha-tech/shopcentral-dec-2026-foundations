@@ -1,0 +1,32 @@
+# CJ-04 · the price a shopper sees. Run the server first:  ./mvnw -q compile exec:java
+
+@host = http://localhost:8080
+@inWeb = locale=en-IN&priceCurrency=INR&priceCountry=IN&priceChannel=in-web
+
+### The first page of published products, priced for the Indian web shop. Expect 200: 24 products, total 39.
+GET {{host}}/api/products?{{inWeb}}
+Accept: application/json
+
+### Only what the Indian store sells. Expect total 38 (der-lange-sommer is sold only in Germany).
+GET {{host}}/api/products?store=shopcentral-in
+Accept: application/json
+
+### One product. The in-web price (₹2,799) beats the IN country price and the base price.
+GET {{host}}/api/products/wireless-earbuds?{{inWeb}}
+Accept: application/json
+
+### The same product as a VIP (a testing lever; the storefront never sends it). Expect ₹2,599.
+GET {{host}}/api/products/wireless-earbuds?{{inWeb}}&priceCustomerGroup=vip
+Accept: application/json
+
+### A product discount: 15 % off women's fashion. Expect price 764915 and originalPrice 899900.
+GET {{host}}/api/products/silk-saree?{{inWeb}}
+Accept: application/json
+
+### Subscribe & Save: a monthly recurringPrice beside the one-time price.
+GET {{host}}/api/products/aloe-face-wash?{{inWeb}}
+Accept: application/json
+
+### German texts and euros from the store alone.
+GET {{host}}/api/products/cotton-kurta?store=shopcentral-de
+Accept: application/json

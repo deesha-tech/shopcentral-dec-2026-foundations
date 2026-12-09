@@ -2,7 +2,6 @@ package com.shopcentral.monolith.catalog.domain;
 
 import com.shopcentral.monolith.catalog.infrastructure.CatalogSeed;
 import com.shopcentral.monolith.shared.domain.LocalizedString;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.time.Instant;
@@ -14,7 +13,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException;
 
 /** Lab 3: indexes by key, by SKU and by slug per locale. */
-@Disabled("enable in Lab 3")
 class ProductIndexTest {
 
     private static final ProductIndex INDEX = new ProductIndex(CatalogSeed.products(),

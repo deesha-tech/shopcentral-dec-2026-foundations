@@ -20,8 +20,10 @@ import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-/** The catalogue from memory over HTTP (contract §3.1, §3.8, §3.9), each product with its base price. */
-@Disabled("enable in Lab 1")
+/**
+ * The catalogue from memory over HTTP (contract §3.1, §3.8, §3.9), each product with the price selected for the
+ * shopper's price context (§15.1) and at most one product discount (§15.2).
+ */
 class ProductApiTest {
 
     private static final HttpClient CLIENT = HttpClient.newHttpClient();
@@ -40,7 +42,7 @@ class ProductApiTest {
     }
 
     @Test
-    void servesOneProductInTheContractShapeWithItsBasePrice() throws Exception {
+    void servesOneProductInTheContractShape() throws Exception {
         HttpResponse<String> response = get("/api/products/wireless-earbuds?" + IN_WEB);
 
         assertThat(response.statusCode()).isEqualTo(200);
@@ -49,8 +51,6 @@ class ProductApiTest {
                 "recurringPrice", "recurringOriginalPrice", "imageUrl", "description", "masterSku", "isBundle",
                 "subscribable");
         assertThat(product.get("name").asString()).isEqualTo("Voltix Buds Wireless Earbuds");
-        // the base price: channel, country and customer-group prices arrive in CJ-04
-        assertThat(product.get("price").get("centAmount").asLong()).isEqualTo(299900);
         assertThat(product.get("price").get("currencyCode").asString()).isEqualTo("INR");
         assertThat(product.get("price").get("fractionDigits").asInt()).isEqualTo(2);
         assertThat(product.get("originalPrice").isNull()).isTrue();
@@ -59,6 +59,39 @@ class ProductApiTest {
                 "https://placehold.co/800x800/222222/FFFFFF/png?text=Voltix%20Buds%20Wireless%20Earbuds%0ABlack");
         assertThat(product.get("masterSku").asString()).isEqualTo("EARBUDS-BLK");
         assertThat(product.get("isBundle").asBoolean()).isFalse();
+    }
+
+    @Test
+    @Disabled("enable in Lab 2")
+    void selectsThePriceForTheShoppersCountryAndChannel() throws Exception {
+        assertThat(priceOf("/api/products/wireless-earbuds?priceCurrency=INR")).isEqualTo(299900);
+        assertThat(priceOf("/api/products/wireless-earbuds?priceCurrency=INR&priceCountry=IN")).isEqualTo(289900);
+        assertThat(priceOf("/api/products/wireless-earbuds?" + IN_WEB)).isEqualTo(279900);
+    }
+
+    @Test
+    @Disabled("enable in Lab 2")
+    void theCustomerGroupLeverSelectsTheMemberPrice() throws Exception {
+        assertThat(priceOf("/api/products/wireless-earbuds?" + IN_WEB + "&priceCustomerGroup=vip")).isEqualTo(259900);
+    }
+
+    @Test
+    @Disabled("enable in Lab 2")
+    void aSubscribableProductHasARecurringPrice() throws Exception {
+        JsonNode faceWash = JSON.readTree(get("/api/products/aloe-face-wash?" + IN_WEB).body());
+
+        assertThat(faceWash.get("subscribable").asBoolean()).isTrue();
+        assertThat(faceWash.get("recurringPrice").get("centAmount").asLong())
+                .isLessThan(faceWash.get("price").get("centAmount").asLong());
+    }
+
+    @Test
+    @Disabled("enable in Lab 3")
+    void aProductDiscountShowsTheStruckThroughPrice() throws Exception {
+        JsonNode saree = JSON.readTree(get("/api/products/silk-saree?" + IN_WEB).body());
+
+        assertThat(saree.get("price").get("centAmount").asLong()).isEqualTo(764915);
+        assertThat(saree.get("originalPrice").get("centAmount").asLong()).isEqualTo(899900);
     }
 
     @Test
@@ -80,7 +113,6 @@ class ProductApiTest {
         assertThat(german.get("slug").asString()).isEqualTo("baumwoll-kurta");
     }
 
-    @Disabled("enable in Lab 5")
     @Test
     void listsTheFirstPageOfPublishedProductsNewestFirst() throws Exception {
         HttpResponse<String> response = get("/api/products?" + IN_WEB);
@@ -123,6 +155,10 @@ class ProductApiTest {
 
         assertThat(response.statusCode()).isEqualTo(422);
         assertThat(JSON.readTree(response.body()).get("detail").asString()).isEqualTo(detail);
+    }
+
+    private static long priceOf(String path) throws Exception {
+        return JSON.readTree(get(path).body()).get("price").get("centAmount").asLong();
     }
 
     private static List<String> fieldNames(JsonNode node) {
