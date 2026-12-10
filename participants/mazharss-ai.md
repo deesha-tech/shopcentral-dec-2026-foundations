@@ -1,6 +1,9 @@
 # Your Name (@your-github-username)
 
-- **Where I work or study:**
-- **What I did before this course:**
-- **What I want from this course:**
-- **A product I would like ShopCentral to sell:**
+I work in ANZ region on multiple technologies
+
+I have always done development throughout my life
+
+I want to learn all modern tech stack required to develop distributed systems
+
+I want to sell tech products for tech savvy folks like you
