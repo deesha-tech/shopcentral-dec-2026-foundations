@@ -79,7 +79,8 @@ You never open a pull request for class work. Tomorrow's starter already holds t
 
 ## 4. Homework: one branch per ticket, one pull request
 
-Every homework ticket (in the **Issues** tab, label `homework`) names its branch and the files you may touch.
+Every homework ticket (in the **Issues** tab, label `homework`) names its branch and the files you may touch. The first time, follow
+[`homework-step-by-step.md`](homework-step-by-step.md): the same commands, with every screen explained.
 
 ```bash
 git switch main
