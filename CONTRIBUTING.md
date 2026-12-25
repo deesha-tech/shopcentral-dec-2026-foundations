@@ -79,31 +79,26 @@ itself.
 You need Git, a JDK 17 or newer, and a terminal. On Windows use Git Bash, or PowerShell with `mvnw.cmd` instead
 of `./mvnw`.
 
-### Already cloned the batch repository in CJ-01? Use that folder
+### Once: clone the batch repository, fork it, and add your fork
 
-You cloned `deesha-tech/shopcentral-dec-2026-foundations` in the first session, so `origin` is the batch
-repository and `git pull` brings each new session. Keep it that way. Fork the repository in the browser
-(**Fork** → **Create fork**), then connect your fork once, under the name `fork`:
+The session guides use these two remotes: `origin` is the batch repository, where each session's starter
+arrives, and `fork` is your copy, where your homework goes.
 
-```bash
-git remote add fork https://github.com/asharao/shopcentral-dec-2026-foundations.git
-```
-
-For every homework: `git switch main`, `git pull`, `git switch -c <the ticket's branch>`, make the change,
-`./mvnw verify`, commit, then `git push -u fork HEAD` and open the link it prints. Skip the next two sections.
-
-### Once: fork, clone, and remember where the batch repository is
-
-1. **Fork.** On `https://github.com/deesha-tech/shopcentral-dec-2026-foundations`, click **Fork** at the top right, keep the name,
-   and click **Create fork**. You now have `https://github.com/asharao/shopcentral-dec-2026-foundations`.
-
-2. **Clone your fork** and add the batch repository as `upstream`:
+1. **Clone the batch repository** (skip this if you already did, as in `SETUP.md`):
 
    ```bash
-   git clone https://github.com/asharao/shopcentral-dec-2026-foundations.git
+   git clone https://github.com/deesha-tech/shopcentral-dec-2026-foundations.git
    cd shopcentral-dec-2026-foundations
-   git remote add upstream https://github.com/deesha-tech/shopcentral-dec-2026-foundations.git
-   git remote -v        # origin = your fork, upstream = the batch repository
+   ```
+
+2. **Fork.** On `https://github.com/deesha-tech/shopcentral-dec-2026-foundations`, click **Fork** at the top right, keep the name,
+   and click **Create fork**. You now have `https://github.com/asharao/shopcentral-dec-2026-foundations`.
+
+3. **Add your fork** as a remote called `fork`:
+
+   ```bash
+   git remote add fork https://github.com/asharao/shopcentral-dec-2026-foundations.git
+   git remote -v        # origin = the batch repository, fork = your fork
    ```
 
    The first push asks you to sign in. Git Credential Manager (installed with Git for Windows and with
@@ -115,9 +110,7 @@ For every homework: `git switch main`, `git pull`, `git switch -c <the ticket's 
 ```bash
 # 1. Start from the batch's latest main
 git switch main
-git fetch upstream
-git merge --ff-only upstream/main
-git push origin main
+git pull
 
 # 2. A branch for this ticket
 git switch -c cj-01/hw-1-participant-asharao
@@ -135,7 +128,7 @@ git diff
 # 6. Commit and push
 git add participants/asharao.md
 git commit -m "CJ-01 HW 1: add asharao's participant file" -m "Closes #N"
-git push -u origin HEAD
+git push -u fork HEAD
 ```
 
 The push prints a link: `Create a pull request for 'cj-01/hw-1-participant-asharao' on GitHub by visiting: ...`.
@@ -144,6 +137,20 @@ request**. With the GitHub CLI you can instead run:
 
 ```bash
 gh pr create --repo deesha-tech/shopcentral-dec-2026-foundations --base main --fill --web
+```
+
+### Cloned your fork as `origin` instead?
+
+That works too; only the names differ. Add the batch repository once as `upstream`, then start each homework with
+these lines instead of `git pull`, and push to `origin` instead of `fork`:
+
+```bash
+git remote add upstream https://github.com/deesha-tech/shopcentral-dec-2026-foundations.git     # once
+
+git switch main
+git fetch upstream
+git merge --ff-only upstream/main
+git push origin main
 ```
 
 ### Changing a pull request after review
@@ -170,9 +177,10 @@ git push
 
 | What you see | What to do |
 |---|---|
-| `Permission to deesha-tech/shopcentral-dec-2026-foundations.git denied` | You pushed to the batch repository, not your fork. Push to the remote that shows your username in `git remote -v`: `fork` if you cloned the batch repository in CJ-01, otherwise `origin`. |
-| `! [rejected] main -> main (non-fast-forward)` | You committed on `main`. Run `git switch -c my-work`, then reset `main` as in the README's *Keeping your fork in step*. |
-| The pull request shows dozens of changed files | Your branch started from an old `main`. Sync your fork, then `git rebase upstream/main` on your branch, or ask the trainer. |
+| `Permission to deesha-tech/shopcentral-dec-2026-foundations.git denied` | You pushed to the batch repository, not your fork. Push with `git push -u fork HEAD`; `git remote -v` must show your username for `fork`. |
+| `fatal: 'fork' does not appear to be a git repository` | Add your fork once: `git remote add fork https://github.com/<your-username>/shopcentral-dec-2026-foundations.git`. |
+| `git pull` refuses, or `! [rejected] main -> main (non-fast-forward)` | You committed on `main`. Run `git switch -c my-work`, `git switch main`, then `git reset --hard origin/main` (with a fork as `origin`: `git reset --hard upstream/main`, then `git push --force-with-lease origin main`). |
+| The pull request shows dozens of changed files | Your branch started from an old `main`, or from a `cj-NN/setup` branch. Update `main` (`git switch main && git pull`), then `git rebase main` on your branch, or ask the trainer. |
 | *"This branch has conflicts"* | You changed a file someone else changed. Homework never needs that; check *files you may touch* in the ticket. |
 | *"Workflow awaiting approval"* | Normal for your first pull request. The trainer approves the run. |
 | `./mvnw: Permission denied` | `chmod +x mvnw`, or `sh mvnw verify`. |
